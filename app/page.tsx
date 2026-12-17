@@ -35,14 +35,11 @@ export default function Home() {
         <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
         <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
           <div className="absolute right-1 bottom-16 flex flex-row">
-            <HeroRow data={[1, 0, 1]}></HeroRow>
-            <HeroRow data={[0, 1, 0]}></HeroRow>
-            <HeroRow data={[1, 0, 1]}></HeroRow>
-            <HeroRow data={[0, 1, 0]}></HeroRow>
-            <HeroRow data={[1, 0, 1]}></HeroRow>
-            <HeroRow data={[0, 1, 0]}></HeroRow>
-            <HeroRow data={[1, 0, 1]}></HeroRow>
-            <HeroRow data={[0, 1, 0]}></HeroRow>
+            <HeroRow data={[1, 1, 1]}></HeroRow>
+            <HeroRow data={[2, 1, 2]}></HeroRow>
+            <HeroRow data={[1, 1, 1]}></HeroRow>
+            <HeroRow data={[2, 2, 2]}></HeroRow>
+            <HeroRow data={[1, 1, 1]}></HeroRow>
           </div>
           <div  className="relative flex flex-col w-fit my-auto z-50 bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">
             
@@ -145,11 +142,13 @@ export default function Home() {
         </nav>
         <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-8 lg:px-0">
           <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
-            <LatticeFrame className="w-fit h-fit mx-auto">
-              <img
+            <LatticeFrame className="w-fit h-fit mx-auto shrink-0">
+              <Image
                 src="/Portrait3.webp"
                 alt="Profile"
                 className="w-60 object-cover"
+                width={320}
+                height={320}
               />
             </LatticeFrame>
             <div className="flex flex-col grow gap-2">
@@ -161,19 +160,25 @@ export default function Home() {
 
               <LatticeFrame variant={3} className="w-full mb-auto">
                 <div className="flex flex-col gap-2 bg-white w-full text-black p-4">
-                  <p className="font-shapiro">Welcome to my portfolio!</p>
+                  <p className="font-shapiro">I&apos;m <b>Luke Cullen</b>, a software and design engineer currently working at UCF&apos;s Center for Distributed Learning.</p>
                 </div>
               </LatticeFrame>
 
-              <div className="flex flex-col gap-0">
+              <div className="flex flex-col gap-0 mt-4">
                 <div className="flex flex-col lg:flex-row gap-0 w-full">
                   <button className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-4 text-white">
                     <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay"/>
-                    <p className="relative z-10 font-mono text-left">See my experience!</p>
+                    <p className="relative z-10 font-mono text-left w-full flex">
+                      See my experience!
+                      <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
+                    </p>
                   </button>
                   <button className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-4 text-white">
                     <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay2"/>
-                    <p className="relative z-10 font-mono text-left">See my projects!</p>
+                    <p className="relative z-10 font-mono text-left w-full flex">
+                      See my projects!
+                      <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
+                    </p>
                   </button>
                 </div>
                 <div className="flex flex-col gap-2 bg-neutral-600 text-white rounded-b-xl p-1 px-4">

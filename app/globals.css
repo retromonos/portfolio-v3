@@ -385,8 +385,33 @@
         /* transform: translateY(-4px); */
         
         .hover-scale {
-            transform: scale(1.10);
+            transform: scale(1.11);
             transform-origin: center;
         }
     }
+}
+
+.hover-shift {
+
+    transition: all 0.1s ease-in-out;
+
+    &:hover {
+        &.hero-overlay-deep {
+            transform: scaleX(-1) translateX(-2px);
+            background-image: radial-gradient(
+                rgba(160, 77, 246, 1) 1.25px,
+                /* rgba(177, 237, 83, 1) 1.25px, */
+                transparent 0
+            );
+        }
+    
+        &.hero-overlay-deep2 {
+            transform: scaleX(-1) translateX(-2px);
+            background-image: radial-gradient(
+                rgba(177, 237, 83, 1) 1.25px,
+                transparent 0
+            );
+        }
+    }
+    
 }
