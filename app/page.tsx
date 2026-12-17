@@ -1,4 +1,5 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import Link from "next/link";
 import Marquee from "react-fast-marquee";
 import BlockHeader from "./components/header";
 import { projects } from "./json/projects.json";
@@ -26,6 +27,7 @@ import {
 import HeroRow from "./components/heroRow";
 import LatticeFrame from "./components/latticeFrame";
 import HeroSquare from "./components/heroSquare";
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -103,43 +105,6 @@ export default function Home() {
         className="relative pb-16 lg:pb-32 flex text-neutral-800 w-full max-w-4xl
         flex-col bg-transparent"
       >
-        <nav className="fixed bg-neutral-700 right-10 lg:right-auto -mr-8 p-2 max-w-60 lg:max-w-4xl w-fit self-end top-2 lg:top-4 flex flex-row gap-2 justify-end z-50 text-lime-300 font-interference">
-          <Image
-            alt="Logo"
-            src={"/logotype.png"}
-            width={32}
-            height={32}
-            style={{ imageRendering: "pixelated" }}
-            className="p-1 w-10 mx-auto bg-neutral-800"
-          ></Image>
-          <a
-            className="nav-btn-container px-2 bg-neutral-900 transition-all duration-200 border-4 border-transparent hover:border-lime-900 hover:bg-lime-950 flex relative"
-            href="#home"
-            aria-label="Link to Home Section"
-          >
-            <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
-            <HomeIcon className="size-4 my-auto text-lime-300"/>
-            <div className="nav-btn-content h-fit my-auto"><span>Home</span></div>
-          </a>
-          <a
-            className="nav-btn-container px-2 bg-neutral-900 transition-all duration-200 border-4 border-transparent hover:border-lime-900 hover:bg-lime-950 flex relative"
-            href="#home"
-            aria-label="Link to Home Section"
-          >
-            <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
-            <HomeIcon className="size-4 my-auto text-lime-300"/>
-            <div className="nav-btn-content h-fit my-auto"><span>Home</span></div>
-          </a>
-          <a
-            className="nav-btn-container px-2 bg-neutral-900 transition-all duration-200 border-4 border-transparent hover:border-lime-900 hover:bg-lime-950 flex relative"
-            href="#home"
-            aria-label="Link to Home Section"
-          >
-            <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
-            <HomeIcon className="size-4 my-auto text-lime-300"/>
-            <div className="nav-btn-content h-fit my-auto"><span>Home</span></div>
-          </a>
-        </nav>
         <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-8 lg:px-0">
           <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
             <LatticeFrame className="w-fit h-fit mx-auto shrink-0">
@@ -166,77 +131,29 @@ export default function Home() {
 
               <div className="flex flex-col gap-0 mt-4">
                 <div className="flex flex-col lg:flex-row gap-0 w-full">
-                  <button className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-4 text-white">
+                  <Link href="/experience" className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-4 text-white">
                     <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay"/>
                     <p className="relative z-10 font-mono text-left w-full flex">
                       See my experience!
                       <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
                     </p>
-                  </button>
-                  <button className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-4 text-white">
+                  </Link>
+                  <Link href="/projects" className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-4 text-white">
                     <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay2"/>
                     <p className="relative z-10 font-mono text-left w-full flex">
                       See my projects!
                       <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
                     </p>
-                  </button>
+                  </Link>
                 </div>
                 <div className="flex flex-col gap-2 bg-neutral-600 text-white rounded-b-xl p-1 px-4">
                   <p className="font-shapiro-wide font-bold">QUICK LINKS</p>
                 </div>
               </div>
-
-              
             </div>
           </div>
         </section>
       </main>
-      <footer className="w-full bg-neutral-700 flex items-center justify-center relative text-white">
-        <div className="w-full max-w-[90vw] lg:max-w-5xl py-8 pb-16 font-interference flex flex-col gap-4">
-          <div className="text-sm font-mono flex flex-row w-full gap-8">
-            <a
-              className="hover:underline flex flex-row w-fit gap-2"
-              target="_blank"
-              href="mailto:lukeculleninc@gmail.com"
-            >
-              <Mail className="lg:size-4 my-auto"/>
-              <div className="my-auto hidden lg:block">lukeculleninc@gmail.com</div>
-            </a>
-            <a
-              className="hover:underline flex flex-row w-fit gap-2"
-              target="_blank"
-              href="https://github.com/retromonos/"
-            >
-              <GithubIcon className="lg:size-4 my-auto"/>
-              <div className="my-auto hidden lg:block">GitHub</div>
-            </a>
-            <a
-              className="hover:underline flex flex-row w-fit gap-2"
-              target="_blank"
-              href="https://www.linkedin.com/in/luke-cullen-319701305/"
-            >
-              <LinkedinIcon className="lg:size-4 my-auto"/>
-              <div className="my-auto hidden lg:block">LinkedIn</div>
-            </a>
-            <a
-              className="hover:underline flex flex-row w-fit gap-2"
-              target="_blank"
-              href="/LukeCullen_Resume_Master.pdf"
-            >
-              <FileText className="lg:size-4 my-auto"/>
-              <div className="my-auto hidden lg:block">Resume</div>
-            </a>
-          </div>
-          <hr className="border-neutral-500" />
-          <div className="text-2xl flex flex-row w-full justify-between">
-            <div className="my-auto">LUKE CULLEN_</div>
-            <div className="text-neutral-300 text-sm font-mono my-auto">
-              © {new Date().getFullYear()} Luke Cullen. All rights reserved.
-            </div>
-          </div>
-        </div>
-        <div className="absolute footer-overlay w-full h-full top-0 pointer-events-none z-10" />
-      </footer>
     </div>
   );
 }

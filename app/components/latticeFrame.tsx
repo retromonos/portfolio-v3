@@ -37,8 +37,8 @@ const LatticeFrame = ({variant=1, className, children}:{variant?: number, classN
         <div className="absolute bg-neutral-700 -bottom-2 -right-2 h-15 w-10 pointer-events-none"/>
         <HeroSquare filled={1} className="absolute -bottom-2 -right-2 h-15 w-10 pointer-events-none"/>
         <div className="relative z-20 bg-white p-2">
-            <div className="absolute -top-0 -right-0 w-20 h-4 bg-lime-600 opacity-10 pointer-events-none"/>
-            <div className="absolute -top-0 -right-0 w-20 h-4 hero-overlay-half pointer-events-none"/>
+            <div className="absolute -top-0 -right-0 w-16 h-4 bg-lime-600 opacity-10 pointer-events-none"/>
+            <div className="absolute -top-0 -right-0 w-16 h-4 hero-overlay-half pointer-events-none"/>
             <div className="absolute -bottom-2 -left-2 w-20 h-4 bg-purple-600 opacity-10 pointer-events-none"/>
             <div className="absolute -bottom-2 -left-2 w-20 h-4 hero-overlay-half2 pointer-events-none"/>
             {children}
