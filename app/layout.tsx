@@ -36,7 +36,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-neutral-700 relative test main-overlay stop-animations`}
       >
-        <nav className="fixed bg-neutral-700 right-4 p-2 w-fit self-end top-4 flex flex-row gap-2 justify-end z-50 text-lime-300 font-interference">
+        <div className="fixed flex gap-2 left-4 top-4 bg-orange-950 text-orange-300 p-1 px-4 rounded-xl text-sm z-50 font-shapiro-wide">
+          <svg className="my-auto" xmlns="http://www.w3.org/2000/svg" aria-hidden viewBox="0 0 24 24" height="14px" width="14px" fill="currentColor"><path d="M1,21L12,2L23,21H1Zm3.45-2h15.1L12,6L4.45,19Zm8.26-1.29Q13,17.43 13,17t-0.29-0.71T12,16t-0.71,0.29T11,17t0.29,0.71T12,18t0.71-0.29ZM11,15h2V10H11v5Zm1-2.5Z"/></svg>
+          UNDER CONSTRUCTION
+        </div>
+        <nav className="fixed bg-neutral-700 right-4 p-2 w-fit self-end top-4 flex flex-col sm:flex-row gap-2 justify-end z-50 text-lime-300 font-interference">
           <Image
             alt="Logo"
             src={"/logotype.png"}
