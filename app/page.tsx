@@ -37,11 +37,13 @@ export default function Home() {
         <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
         <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
           <div className="absolute right-1 bottom-16 flex flex-row">
-            <HeroRow data={[1, 1, 1]}></HeroRow>
-            <HeroRow data={[2, 1, 2]}></HeroRow>
-            <HeroRow data={[1, 1, 1]}></HeroRow>
-            <HeroRow data={[2, 2, 2]}></HeroRow>
-            <HeroRow data={[1, 1, 1]}></HeroRow>
+            <HeroRow data={[0, 2, 2, 2, 0]}></HeroRow>
+            <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
+            <HeroRow data={[2, 2, 1, 2, 2]}></HeroRow>
+            <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
+            <HeroRow data={[2, 2, 2, 2, 2]}></HeroRow>
+            <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
+            <HeroRow data={[0, 2, 2, 2, 0]}></HeroRow>
           </div>
           <div  className="relative flex flex-col w-fit my-auto z-50 bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">
             
@@ -124,7 +126,7 @@ export default function Home() {
               </div>
 
               <LatticeFrame variant={3} className="w-full mb-auto">
-                <div className="flex flex-col gap-2 bg-white w-full text-black p-4">
+                <div className="flex flex-col gap-2 bg-white w-full text-black p-6 px-4">
                   <p className="font-shapiro">I&apos;m <b>Luke Cullen</b>, a software and design engineer currently working at UCF&apos;s Center for Distributed Learning.</p>
                 </div>
               </LatticeFrame>
