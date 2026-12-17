@@ -145,7 +145,7 @@ export default function Home() {
         </nav>
         <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-8 lg:px-0">
           <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
-            <LatticeFrame>
+            <LatticeFrame className="w-fit h-fit mx-auto">
               <img
                 src="/Portrait3.webp"
                 alt="Profile"
@@ -153,21 +153,35 @@ export default function Home() {
               />
             </LatticeFrame>
             <div className="flex flex-col grow gap-2">
-              <div className="flex flex-row gap-2 mb-2">
-                <LatticeFrame className="ml-2" variant={2}>
+              <div className="flex flex-row gap-2 mb-4">
+                <LatticeFrame variant={2}>
                   <div className="font-interference text-3xl bg-white p-4 pb-3 pr-2.5">Hello!</div>
                 </LatticeFrame>
               </div>
-              <div className="flex flex-col lg:flex-row gap-2 w-full">
-                <div className="relative w-full font-shapiro text-lg bg-lime-950 border-lime-900 border-8 h-fit p-4 text-white">
-                  <div className="absolute w-full h-full top-0 left-0 hero-overlay"/>
-                  <p className="relative z-10 font-mono">See my experience!</p>
+
+              <LatticeFrame variant={3} className="w-full mb-auto">
+                <div className="flex flex-col gap-2 bg-white w-full text-black p-4">
+                  <p className="font-shapiro">Welcome to my portfolio!</p>
                 </div>
-                <div className="relative w-full font-shapiro text-lg bg-purple-950 border-purple-900 border-8 h-fit p-4 text-white">
-                  <div className="absolute w-full h-full top-0 left-0 hero-overlay2"/>
-                  <p className="relative z-10 font-mono">See my projects!</p>
+              </LatticeFrame>
+
+              <div className="flex flex-col gap-0">
+                <div className="flex flex-col lg:flex-row gap-0 w-full">
+                  <button className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-4 text-white">
+                    <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay"/>
+                    <p className="relative z-10 font-mono text-left">See my experience!</p>
+                  </button>
+                  <button className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-4 text-white">
+                    <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay2"/>
+                    <p className="relative z-10 font-mono text-left">See my projects!</p>
+                  </button>
+                </div>
+                <div className="flex flex-col gap-2 bg-neutral-600 text-white rounded-b-xl p-1 px-4">
+                  <p className="font-shapiro-wide font-bold">QUICK LINKS</p>
                 </div>
               </div>
+
+              
             </div>
           </div>
         </section>
