@@ -133,14 +133,14 @@ export default function Home() {
 
               <div className="flex flex-col gap-0 mt-4">
                 <div className="flex flex-col lg:flex-row gap-0 w-full">
-                  <Link href="/experience" className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-4 py-2 text-white">
+                  <Link href="/experience" className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-2 text-white">
                     <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay"/>
                     <p className="relative z-10 font-mono text-left w-full flex">
                       See my experience!
                       <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
                     </p>
                   </Link>
-                  <Link href="/projects" className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-4 py-2 text-white">
+                  <Link href="/projects" className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-2 text-white">
                     <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay2"/>
                     <p className="relative z-10 font-mono text-left w-full flex">
                       See my projects!

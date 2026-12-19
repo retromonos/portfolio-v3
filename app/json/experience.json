@@ -91,27 +91,6 @@
         "Web Development",
         "Server Management"
       ]
-    },
-    {
-      "name": "Publix Super Markets",
-      "title": "Cashier",
-      "rarity": "Uncommon",
-      "description": "Working as a Cashier, I interacted with hundreds of customers a day, making sure that their needs are met and that they are truly happy to shop at Publix. As my first job, it's where I built much of my soft skills and self-accountability.",
-      "time": "2/23 - 2/26",
-      "links": ["https://corporate.publix.com/"],
-      "location": "Orlando, FL",
-      "logo": "/jobs/publix_super_markets_logo.jpg",
-      "bullets": [
-        "Processing customer transactions efficiently while providing great service.",
-        "Able to adapt easily to changes in working condition/customer inflow.",
-        "Working as a team to ensure the completion of all daily tasks while keeping store operations running smoothly."
-      ],
-      "skills": [
-        "Customer Service",
-        "Conflict Resolution",
-        "Adaptability",
-        "Teamwork"
-      ]
     }
   ]
 }
