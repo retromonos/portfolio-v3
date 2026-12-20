@@ -81,7 +81,7 @@ export default function Home() {
               <a
                 className="hover:underline p-2 bg-neutral-900 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
                 target="_blank"
-                href="/LukeCullen_Resume_Master.pdf"
+                href="/LukeCullen_Resume_12_26.pdf"
                 aria-label="Link to Resume"
               >
                 <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>

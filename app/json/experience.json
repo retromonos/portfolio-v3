@@ -10,8 +10,11 @@
       "location": "Orlando, FL",
       "logo": "/jobs/ucf_logo_new.jpg",
       "bullets": [
-        "Refactored <b>LitJS</b> data dashboard components to reduce redundancy, shrinking codebase by <b>4,500</b> lines.",
-        "Rewriting an advisory data service to use the <b>LTI 1.3</b> standard on <b>AWS Lambda</b>, preventing deprecation."
+        "Took over ownership of <i>UCFHere</i>, UCF’s <b>primary class attendance tool</b> which handles <b>over 1 million</b> attendances a year, <b>managing and shipping a major feature update</b> for instructors end-to-end through the development process.",
+        "Collaborating with teams across our department to institute <b>user feedback/testing</b> procedures for client-facing products.",
+        "Upgraded UCFHere’s <b>CI/CD infra</b>, reducing build/test times by <b>100%</b> and deploying with <b>AWS IAM</b> using OIDC.",
+        "<b>Designed and implemented</b> new chat history pages for an <b>award-winning course chatbot</b> as part of its full redesign.",
+        "Rewrote a data dashboard to use <b>LTI 1.3</b> auth on <b>AWS Lambda</b> and <b>DynamoDB</b>, preventing tool deprecation."
       ],
       "skills": [
         "Teamwork",
@@ -24,7 +27,7 @@
     },
     {
       "name": "UCF CDL",
-      "title": "Web Developer Intern",
+      "title": "Software Engineer Intern",
       "rarity": "Exotic",
       "description": "",
       "time": "10/25 - 9/26",
@@ -32,10 +35,10 @@
       "location": "Orlando, FL",
       "logo": "/jobs/techrangers.webp",
       "bullets": [
-        "Contributed to major updates for our gamified learning platform, Materia, making sweeping responsive design changes in React, and upgrading developer tools to support a full Python rewrite.",
-        "Took over development of a new dashboard for user-generated content in Materia, focusing on interaction design, UI/UX implementation, and detailed meta-data searching.",
-        "Working with various faculty members and designers to fully rewrite multiple Materia activities in JavaScript, improving student accessibility and adding pedagogical value.",
-        "Deployed a major update to an LTI tool for quiz accessibility requests on AWS EC2 servers, writing new Docker configurations and upgrading it to support the newer, more secure LTI 1.3 standard."
+        "Owned development of a new dashboard for <b>user-generated content</b> for our gamified learning platform, <i>Materia</i>, implementing <b>content creation and moderation tools</b>, as well as content curation, in <b>Django</b> and <b>React</b>.",
+        "Engaged in communication with <b>designers and clients</b> while updating <b>7</b> Materia game templates to improve educational outcomes, <b>implementing full redesigns</b> and improving accessibility through <b>responsive design standards.</b>",
+        "Refactored data dashboard components to be <b>reusable</b>, reducing redundancy and shrinking the codebase by <b>4,500 lines.</b>",
+        "Rewrote an <b>open-source</b> quiz accommodation tool to use <b>LTI 1.3</b> auth and run via <b>Docker Compose</b> configurations."
       ],
       "skills": [
         "Teamwork",
@@ -56,9 +59,9 @@
       "location": "Orlando, FL",
       "logo": "/jobs/knighthacks.jpg",
       "bullets": [
-        "Authored attendance tracking systems and an accompanying management interface in React and Node.js, storing valuable metrics for 60 workshop/sponsor events and 6,400+ check-in instances throughout the weekend while implementing rapid hot-fixes.",
-        "Organized the Knight Hacks VIII hackathon with 90% positive ratings, as well as developing for our hacker management infrastructure, Blade, which achieved a peak of about 850 concurrent users during the event.",
-        "Created a permission management system for Blade, which syncs roles with our Discord community to allow for improved onboarding of new team members and heightened security for our hackathon operations."
+        "Organized the <b>Knight Hacks VIII</b> hackathon with <b>90% positive ratings</b>, as well as developing for our hacker management infrastructure, <b>Blade</b>, which achieved a peak of <b>850</b> concurrent users during the event.",
+        "Authored <b>event/attendance management systems</b> in <b>React and Node.js/tRPC</b>, tracking valuable metrics for <b>60</b> workshops and <b>6,400+</b> check-in instances throughout the hackathon weekend while implementing <b>rapid hot-fixes.</b>",
+        "Created a <b>permission management system</b> for Blade, which syncs roles with our Discord community to allow for <b>improved onboarding</b> of new team members and <b>heightened operational security.</b>"
       ],
       "skills": [
         "Leadership",
@@ -79,10 +82,9 @@
       "location": "Orlando, FL",
       "logo": "/jobs/dentracex.jpg",
       "bullets": [
-        "Co-founded a non-profit organization dedicated to collecting dental records of missing persons, in order to cross-reference them with unidentified remains.",
-        "Authored our organization infrastructure entirely from scratch using React, ExpressJS, PostgreSQL, and an AWS S3 bucket for secure data storage.",
-        "Constructed a <b>novel</b> code-based representation for jaw/tooth records, allowing easy searching/filtering to identify <b>real-world</b> human remains, intended for use by <b>medical examiners</b> and <b>independent investigators.</b>",
-        "Working with a team of <b>diverse disciplines</b> to process and handle sensitive medical information and maintain legal compliance."
+        "<b>Co-founded a non-profit organization</b> dedicated to collecting dental records of missing persons, in order to cross-reference them with unidentified remains and reunite them with their families.",
+        "Responsible for authoring and maintaining the <b>entire organization’s infrastructure</b>, including the database panel <i>(React, FastAPI, PostgreSQL)</i>, <b>CI/CD</b>, and secure storage of client dental records via <b>AWS S3.</b>",
+        "Constructed a <b>novel</b> code-based representation for jaw/tooth records, allowing easy searching/filtering to identify <b>real-world</b> human remains, intended for <b>medical examiners</b> and <b>independent investigators.</b>"
       ],
       "skills": [
         "Project Management",

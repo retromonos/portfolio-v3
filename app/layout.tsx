@@ -108,7 +108,7 @@ export default function RootLayout({
               <a
                 className="hover:underline flex flex-row w-fit gap-2"
                 target="_blank"
-                href="/LukeCullen_Resume_Master.pdf"
+                href="/LukeCullen_Resume_12_26.pdf"
               >
                 <FileText className="lg:size-4 my-auto"/>
                 <div className="my-auto hidden lg:block">Resume</div>
