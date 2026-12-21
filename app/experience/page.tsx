@@ -43,7 +43,7 @@ export default function ExperiencePage() {
                 }
                 </Marquee>
             </section>
-            <section id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 sm:px-0">
+            <section id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
                 {jobs.map((job, index) => (
                     <article key={index} className="flex flex-col text-black gap-6">
                         <div className="flex flex-col md:flex-row gap-2 w-full">
@@ -63,11 +63,18 @@ export default function ExperiencePage() {
                         </div>
                         {
                         job.description && (
-                        <LatticeFrame variant={3}>
-                            <div className="bg-white text-black p-4 flex flex-col gap-2">
-                                <h3 className="font-shapiro" dangerouslySetInnerHTML={{ __html: job.description }}></h3>
-                            </div>
-                        </LatticeFrame>
+                        <div className="flex flex-col md:flex-row gap-8 w-full">
+                            {job.logo && (
+                            // <LatticeFrame variant={2} className="my-auto shrink-0">
+                                <img src={job.logo} alt={job.name} className="w-28 object-cover"/>
+                            // </LatticeFrame>
+                            )}
+                            <LatticeFrame variant={3} className="my-auto">
+                                <div className="bg-white text-black p-4 flex flex-col gap-2">
+                                    <h3 className="font-shapiro" dangerouslySetInnerHTML={{ __html: job.description }}></h3>
+                                </div>
+                            </LatticeFrame>
+                        </div>
                         )}
                         <LatticeFrame variant={3}>
                             <div className="bg-white text-black p-4 flex flex-col gap-2">

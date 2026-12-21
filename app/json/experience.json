@@ -50,6 +50,28 @@
       ]
     },
     {
+      "name": "DenTraceX",
+      "title": "Lead Developer, VP",
+      "rarity": "Rare",
+      "description": "DenTraceX is a Florida non-profit organization dedicated to collecting dental records of missing persons, in order to cross-reference them with unidentified remains. My main role as Lead Developer is the implementation of the entire organization's tech stack, such as our database, security, and client-facing webpages.",
+      "time": "5/25 - Present",
+      "links": ["https://dentracex.org/"],
+      "location": "Orlando, FL",
+      "logo": "/jobs/dentracex.jpg",
+      "bullets": [
+        "<b>Co-founded a non-profit organization</b> dedicated to collecting dental records of missing persons, in order to cross-reference them with unidentified remains and reunite them with their families.",
+        "Responsible for authoring and maintaining the <b>entire organization’s infrastructure</b>, including the database panel <i>(React, FastAPI, PostgreSQL)</i>, <b>CI/CD</b>, and secure storage of client dental records via <b>AWS S3.</b>",
+        "Constructed a <b>novel</b> code-based representation for jaw/tooth records, allowing easy searching/filtering to identify <b>real-world</b> human remains, intended for <b>medical examiners</b> and <b>independent investigators.</b>"
+      ],
+      "skills": [
+        "Project Management",
+        "Teamwork",
+        "Corporation Development",
+        "Web Development",
+        "Server Management"
+      ]
+    },
+    {
       "name": "Knight Hacks",
       "title": "Hackathon Organizer, Developer",
       "rarity": "Legendary",
@@ -70,28 +92,6 @@
         "Logistics",
         "Teamwork",
         "Budgeting"
-      ]
-    },
-    {
-      "name": "DenTraceX",
-      "title": "Lead Developer, Vice President",
-      "rarity": "Rare",
-      "description": "DenTraceX is a Florida non-profit organization dedicated to collecting dental records of missing persons, in order to cross-reference them with unidentified remains. My main role as Lead Developer is the implementation of the entire organization's tech stack, such as our database, security, and client-facing webpages.",
-      "time": "5/25 - Present",
-      "links": ["https://www.instagram.com/dentracex/"],
-      "location": "Orlando, FL",
-      "logo": "/jobs/dentracex.jpg",
-      "bullets": [
-        "<b>Co-founded a non-profit organization</b> dedicated to collecting dental records of missing persons, in order to cross-reference them with unidentified remains and reunite them with their families.",
-        "Responsible for authoring and maintaining the <b>entire organization’s infrastructure</b>, including the database panel <i>(React, FastAPI, PostgreSQL)</i>, <b>CI/CD</b>, and secure storage of client dental records via <b>AWS S3.</b>",
-        "Constructed a <b>novel</b> code-based representation for jaw/tooth records, allowing easy searching/filtering to identify <b>real-world</b> human remains, intended for <b>medical examiners</b> and <b>independent investigators.</b>"
-      ],
-      "skills": [
-        "Project Management",
-        "Teamwork",
-        "Corporation Development",
-        "Web Development",
-        "Server Management"
       ]
     }
   ]

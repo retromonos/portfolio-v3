@@ -44,7 +44,7 @@ export default function ProjectsPage() {
                 }
                 </Marquee>
             </section>
-            <section id="projects" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 sm:px-0">
+            <section id="projects" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
                 {projects.map((project, index) => (
                     <article key={index} className="flex flex-col text-black gap-6">
                         <div className="flex flex-col md:flex-row gap-2 w-full">
