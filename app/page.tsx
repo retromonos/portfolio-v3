@@ -102,10 +102,10 @@ export default function Home() {
         </Marquee>
       </section>
       <main
-        className="relative pb-16 lg:pb-32 flex text-neutral-800 w-full max-w-4xl
+        className="relative pb-16 flex text-neutral-800 w-full max-w-4xl
         flex-col bg-transparent"
       >
-        <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-8 lg:px-0">
+        <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-4 lg:px-0">
           <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
             <LatticeFrame className="w-fit h-fit mx-auto shrink-0">
               <Image
