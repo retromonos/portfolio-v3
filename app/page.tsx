@@ -45,9 +45,9 @@ export default function Home() {
             <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
             <HeroRow data={[0, 2, 2, 2, 0]}></HeroRow>
           </div>
-          <div  className="relative flex flex-col w-fit my-auto z-50 bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">
+          <div  className="relative rounded-br-xl flex flex-col w-fit my-auto z-50 rounded-tl-xl bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">
             
-            <div className="w-fit max-w-full z-20 h-fit mb-2 flex flex-row justify-center flex-wrap gap-1 overflow-hidden font-mono lg:outline-8 match-bg match-outline">
+            <div className="w-fit rounded-tl-xl max-w-full z-20 h-fit mb-2 flex flex-row justify-center flex-wrap gap-1 overflow-hidden font-mono lg:outline-8 match-bg match-outline">
               <div className="bg-neutral-800 tracking-wider text-purple-300 p-2 w-fit">
                 CONTACT ME
               </div>
@@ -89,7 +89,7 @@ export default function Home() {
               </a>
               
             </div>
-            <h1 className="font-interference h-full text-3xl lg:text-5xl name-stroke bg-neutral-800 text-lime-300 text-center w-full lg:w-fit py-2 pb-1 px-2 lg:px-4 lg:outline-8 match-outline">
+            <h1 className="font-interference h-full text-3xl lg:text-5xl name-stroke bg-neutral-800 text-lime-300 text-center w-full lg:w-fit py-2 pb-1 px-2 lg:px-4 lg:outline-8 match-outline rounded-br-xl">
               Luke Cullen
             </h1>
           </div>

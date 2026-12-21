@@ -21,11 +21,12 @@ export default function ProjectsPage() {
                     <HeroRow data={[0, 2, 0, 2]}></HeroRow>
                     <HeroRow data={[0, 2, 0, 2]}></HeroRow>
                 </div>
-                <div  className="relative flex flex-col w-fit my-auto z-50 bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">    
-                    <h1 className="font-interference h-full text-3xl lg:text-5xl name-stroke bg-neutral-800 text-purple-300 text-center w-full lg:w-fit py-2 pb-1 px-2 lg:px-4 lg:outline-8 match-outline">
-                        Projects
+
+                <LatticeFrame variant={3} className="h-fit my-auto mx-auto lg:mx-0">
+                    <h1 className="font-interference text-purple-300 text-3xl lg:text-5xl bg-neutral-800 p-4 py-2 pt-3">
+                    Projects
                     </h1>
-                </div>
+                </LatticeFrame>
 
                 {/* <img src="/HeroEffectA.svg" className="absolute -bottom-24 -right-0 opacity-50 w-100 h-100 object-cover pointer-events-none"></img> */}
                 </div>
