@@ -45,60 +45,58 @@ export default function Home() {
             <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
             <HeroRow data={[0, 2, 2, 2, 0]}></HeroRow>
           </div>
-          <div  className="relative rounded-br-xl flex flex-col w-fit my-auto z-50 rounded-tl-xl bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">
-            
-            <div className="w-fit rounded-tl-xl max-w-full z-20 h-fit mb-2 flex flex-row justify-center flex-wrap gap-1 overflow-hidden font-mono lg:outline-8 match-bg match-outline">
-              <div className="bg-neutral-800 tracking-wider text-purple-300 p-2 w-fit">
+          <div className="flex flex-col gap-2 w-fit my-auto z-50 mx-auto lg:mx-0">
+            <div className="flex flex-row font-shapiro-wide font-bold w-fit">
+              <div className="text-purple-300 w-fit my-auto mr-2">
                 CONTACT ME
               </div>
               <a
-                className="hover:underline p-2 bg-neutral-900 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
+                className="hover:underline p-1 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
                 target="_blank"
                 href="mailto:lukeculleninc@gmail.com"
                 aria-label="Link to Email: lukeculleninc@gmail.com"
               >
-                <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
+                {/* <div className="w-full h-full absolute top-0 left-0 button-overlay"></div> */}
                 <Mail className="size-4 my-auto text-purple-300"/>
               </a>
               <a
-                className="hover:underline p-2 bg-neutral-900 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
+                className="hover:underline p-1 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
                 target="_blank"
                 href="https://github.com/retromonos/"
                 aria-label="Link to GitHub"
               >
-                <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
+                {/* <div className="w-full h-full absolute top-0 left-0 button-overlay"></div> */}
                 <GithubIcon className="size-4 my-auto text-purple-300"/>
               </a>
               <a
-                className="hover:underline p-2 bg-neutral-900 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
+                className="hover:underline p-1 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
                 target="_blank"
                 href="https://www.linkedin.com/in/luke-cullen-319701305/"
                 aria-label="Link to LinkedIn"
               >
-                <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
+                {/* <div className="w-full h-full absolute top-0 left-0 button-overlay"></div> */}
                 <LinkedinIcon className="size-4 my-auto text-purple-300"/>
               </a>
               <a
-                className="hover:underline p-2 bg-neutral-900 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
+                className="hover:underline p-1 transition-colors duration-200 border-4 border-transparent hover:border-purple-900 hover:bg-purple-950 flex relative"
                 target="_blank"
                 href="/LukeCullen_Resume_12_26.pdf"
                 aria-label="Link to Resume"
               >
-                <div className="w-full h-full absolute top-0 left-0 button-overlay"></div>
+                {/* <div className="w-full h-full absolute top-0 left-0 button-overlay"></div> */}
                 <FileText className="size-4 my-auto text-purple-300"/>
               </a>
               
             </div>
-            <h1 className="font-interference h-full text-3xl lg:text-5xl name-stroke bg-neutral-800 text-lime-300 text-center w-full lg:w-fit py-2 pb-1 px-2 lg:px-4 lg:outline-8 match-outline rounded-br-xl">
+            <h1 className="font-interference text-5xl text-lime-300 ">
               Luke Cullen
             </h1>
           </div>
-          {/* <img src="/HeroEffectA.svg" className="absolute -bottom-24 -right-0 opacity-50 w-100 h-100 object-cover pointer-events-none"></img> */}
         </div>
         <Marquee
           autoFill={true}
           pauseOnHover={true}
-          className="h-8 w-full bg-neutral-700 font-mono tracking-wider text-white p-2 z-200 absolute bottom-8 left-0"
+          className="h-8 w-full bg-neutral-600 font-mono tracking-wider text-white p-2 z-200 absolute bottom-8 left-0"
         >
           ASSERT//&nbsp;SOFTWARE_ENGINEER..FULLSTACK_DEVELOPER..FRONT_END_DESIGNER::::
         </Marquee>

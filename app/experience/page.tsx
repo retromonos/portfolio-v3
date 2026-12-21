@@ -12,32 +12,23 @@ export default function ExperiencePage() {
             <section id="title" className="w-full h-80 bg-neutral-900 relative overflow-hidden z-10">
                 <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
                 <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
-                <div className="absolute right-1 bottom-16 flex flex-row">
-                    <HeroRow data={[0, 1, 1, 1, 1]}></HeroRow>
-                    <HeroRow data={[0, 1, 0, 0, 1]}></HeroRow>
-                    <HeroRow data={[1, 1, 1, 1, 1]}></HeroRow>
-                    <HeroRow data={[1, 0, 1, 0, 1]}></HeroRow>
-                    <HeroRow data={[1, 1, 1, 1, 1]}></HeroRow>
-                    <HeroRow data={[0, 1, 0, 0, 1]}></HeroRow>
-                    <HeroRow data={[0, 1, 1, 1, 1]}></HeroRow>
-                </div>
-                {/* <div className="relative flex flex-col w-fit my-auto z-50 bg-neutral-700 p-2 lg:p-0 lg:bg-transparent mx-auto lg:mx-0">    
-                    <h1 className="font-interference h-full text-3xl lg:text-5xl name-stroke bg-neutral-800 text-lime-300 text-center w-full lg:w-fit py-2 pb-1 px-2 lg:px-4 lg:outline-8 match-outline">
-                    Experience
+                    <div className="absolute right-1 bottom-16 flex flex-row">
+                        <HeroRow data={[0, 1, 1, 1, 1]}></HeroRow>
+                        <HeroRow data={[0, 1, 0, 0, 1]}></HeroRow>
+                        <HeroRow data={[1, 1, 1, 1, 1]}></HeroRow>
+                        <HeroRow data={[1, 0, 1, 0, 1]}></HeroRow>
+                        <HeroRow data={[1, 1, 1, 1, 1]}></HeroRow>
+                        <HeroRow data={[0, 1, 0, 0, 1]}></HeroRow>
+                        <HeroRow data={[0, 1, 1, 1, 1]}></HeroRow>
+                    </div>
+                    <h1 className="font-interference text-lime-300 text-3xl sm:text-5xl bg-transparent my-auto mx-auto sm:mx-4 lg:mx-0">
+                        Experience
                     </h1>
-                </div> */}
-
-                <LatticeFrame variant={3} className="h-fit my-auto mx-auto lg:mx-0">
-                    <h1 className="font-interference text-lime-300 text-3xl lg:text-5xl bg-neutral-800 p-4 py-2 pt-3">
-                    Experience
-                    </h1>
-                </LatticeFrame>
-
                 </div>
                 <Marquee
                 autoFill={true}
                 pauseOnHover={true}
-                className="h-8 w-full bg-neutral-700 font-mono tracking-wider text-white p-2 z-200 absolute bottom-8 left-0"
+                className="h-8 w-full bg-neutral-600 font-mono tracking-wider text-white p-2 z-200 absolute bottom-8 left-0"
                 >
                 {"//"}
                 {

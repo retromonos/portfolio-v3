@@ -11,29 +11,25 @@ export default function ProjectsPage() {
             <section id="title" className="w-full h-80 bg-neutral-900 relative overflow-hidden z-10">
                 <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
                 <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
-                <div className="absolute right-1 bottom-16 flex flex-row">
-                    <HeroRow data={[2, 0, 2, 0]}></HeroRow>
-                    <HeroRow data={[2, 0, 2, 0]}></HeroRow>
-                    <HeroRow data={[0, 2, 0, 0]}></HeroRow>
-                    <HeroRow data={[0, 2, 0, 0]}></HeroRow>
-                    <HeroRow data={[0, 0, 2, 0]}></HeroRow>
-                    <HeroRow data={[0, 0, 2, 0]}></HeroRow>
-                    <HeroRow data={[0, 2, 0, 2]}></HeroRow>
-                    <HeroRow data={[0, 2, 0, 2]}></HeroRow>
-                </div>
+                    <div className="absolute right-1 bottom-16 flex flex-row">
+                        <HeroRow data={[2, 0, 2, 0]}></HeroRow>
+                        <HeroRow data={[2, 0, 2, 0]}></HeroRow>
+                        <HeroRow data={[0, 2, 0, 0]}></HeroRow>
+                        <HeroRow data={[0, 2, 0, 0]}></HeroRow>
+                        <HeroRow data={[0, 0, 2, 0]}></HeroRow>
+                        <HeroRow data={[0, 0, 2, 0]}></HeroRow>
+                        <HeroRow data={[0, 2, 0, 2]}></HeroRow>
+                        <HeroRow data={[0, 2, 0, 2]}></HeroRow>
+                    </div>
 
-                <LatticeFrame variant={3} className="h-fit my-auto mx-auto lg:mx-0">
-                    <h1 className="font-interference text-purple-300 text-3xl lg:text-5xl bg-neutral-800 p-4 py-2 pt-3">
-                    Projects
+                    <h1 className="font-interference text-purple-300 text-3xl sm:text-5xl bg-transparent my-auto mx-auto sm:mx-4 lg:mx-0">
+                        Projects
                     </h1>
-                </LatticeFrame>
-
-                {/* <img src="/HeroEffectA.svg" className="absolute -bottom-24 -right-0 opacity-50 w-100 h-100 object-cover pointer-events-none"></img> */}
                 </div>
                 <Marquee
                 autoFill={true}
                 pauseOnHover={true}
-                className="h-8 w-full bg-neutral-700 font-mono tracking-wider text-white p-2 z-200 absolute bottom-8 left-0"
+                className="h-8 w-full bg-neutral-600 font-mono tracking-wider text-white p-2 z-200 absolute bottom-8 left-0"
                 >
                 {"//"}
                 {
