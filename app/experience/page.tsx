@@ -44,7 +44,7 @@ export default function ExperiencePage() {
                 {jobs.map((job, index) => (
                     <article key={index} className="flex flex-col text-black gap-4">
                         <div className="flex sm:hidden flex-row gap-1 mr-auto">
-                            <Link target="_blank" href={job.links[0]} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
+                            <Link target="_blank" href={job.links[0]} aria-label={`Visit ${job.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
                                 <Globe className="my-auto"/>
                             </Link>
                             <p className="mt-auto ml-auto h-full bg-white rounded-r-xl font-mono px-3 py-1">{job.time}</p>
@@ -60,7 +60,7 @@ export default function ExperiencePage() {
 
                             <div className="ml-auto mt-auto hidden sm:flex flex-row gap-1">
                                 <p className="mt-auto ml-auto h-full bg-white rounded-l-xl font-mono px-3 py-1">{job.time}</p>
-                                <Link target="_blank" href={job.links[0]} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
+                                <Link target="_blank" href={job.links[0]} aria-label={`Visit ${job.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
                                     <Globe className="my-auto"/>
                                 </Link>
                             </div>
