@@ -65,7 +65,7 @@ export default function ProjectsPage() {
                                 autoFill={true}
                                 direction="right"
                                 pauseOnHover={true}
-                                className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white"
+                                className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white overflow-hidden"
                                 >
                                     <span className="py-2">
                                         {`..//${project.tools.join("..").toUpperCase()}`}
