@@ -65,9 +65,11 @@ export default function ProjectsPage() {
                                 autoFill={true}
                                 direction="right"
                                 pauseOnHover={true}
-                                className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white p-2 z-200 left-0"
+                                className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white"
                                 >
-                                {`..//${project.tools.join("..").toUpperCase()}`}
+                                    <span className="py-2">
+                                        {`..//${project.tools.join("..").toUpperCase()}`}
+                                    </span>
                                 </Marquee>
                             </div>
                         </div>
