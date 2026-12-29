@@ -19,7 +19,17 @@ export default function ProjectTemplate() {
     }
 
     return (
-        <div className="bg-neutral-800/50">
+        <div className="bg-purple-950/65">
+            <div aria-hidden="true" className="project-opening-overlay bg-neutral-900 flex py-32 font-interference">
+                <div className="absolute inset-0 hero-overlay-half2 project-opening-opacity"></div>
+                <div className="hidden sm:block absolute w-54 bg-purple-700 top-0 left-0 p-4 text-lg">CONNECTING...</div>
+                <div className="hidden sm:block absolute w-54 bg-purple-700 bottom-0 left-0 p-4 text-lg">CONNECTING...</div>
+                <div className="hidden sm:block absolute w-54 bg-purple-700 top-0 right-0 p-4 text-lg">CONNECTING...</div>
+                <div className="hidden sm:block absolute w-54 bg-purple-700 bottom-0 right-0 p-4 text-lg">CONNECTING...</div>
+                <div className="m-auto min-w-fit py-2 px-8 bg-purple-700 flex project-opening-link project-opening-opacity">
+                    <div className="text-5xl text-black py-1 pt-3 px-4 m-auto">LINK_RDY</div>
+                </div>
+            </div>
             {/* <img src={project.images[1]} alt={project.name} className="max-w-4xl w-full h-auto mx-auto"/> */}
             <header className="max-w-4xl mx-auto p-4 lg:p-8 py-8 bg-purple-950 relative min-h-80 flex flex-col justify-end">
                 <div className="absolute hero-overlay w-full h-full top-0 left-0"></div>

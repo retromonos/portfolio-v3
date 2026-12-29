@@ -355,24 +355,6 @@
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .stop-animations {
-    * {
-        animation-play-state: paused; 
-        /* OR completely remove it if you prefer static text: */
-        animation: none;
-        transition: none;
-
-        &:hover {
-            scale: 1 !important;
-        }
-    }
-    .rfm-marquee-container div {
-        animation-play-state: paused;
-    }
-  }
-}
-
 .hover-scale {
     transition: transform 0.1s ease-in-out;
 }
@@ -437,4 +419,60 @@
         }
     }
     
+}
+
+.project-opening-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    animation: project-opening-fade 0.2s ease-out 0.5s forwards;
+}
+
+.project-opening-opacity {
+    /* opacity: 0; */
+    animation: project-opening-opacity 0.3s ease-in;
+}
+
+@keyframes project-opening-opacity {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.project-opening-link {
+    animation: project-opening-link-anim 0.25s ease-in 0.1s both;
+}
+
+@keyframes project-opening-fade {
+    from { opacity: 1; }
+    to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes project-opening-link-anim {
+    from { width: 0; opacity: 1; }
+    to { width: 100%; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stop-animations {
+    * {
+        animation-play-state: paused !important; 
+        /* OR completely remove it if you prefer static text: */
+        animation: none !important;
+        transition: none !important;
+        scale: 1 !important;
+
+        &:hover {
+            scale: 1 !important;
+            transform: none !important;
+        }
+    }
+    .rfm-marquee-container div {
+        animation-play-state: paused;
+    }
+
+    .project-opening-overlay {
+        display: none;
+    }
+  }
 }
