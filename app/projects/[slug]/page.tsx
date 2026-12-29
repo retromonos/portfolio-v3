@@ -27,7 +27,7 @@ export default function ProjectTemplate() {
                 <div className="hidden sm:block absolute w-54 bg-purple-700 top-0 right-0 p-4 text-lg">CONNECTING...</div>
                 <div className="hidden sm:block absolute w-54 bg-purple-700 bottom-0 right-0 p-4 text-lg">CONNECTING...</div>
                 <div className="m-auto min-w-fit py-2 px-8 bg-purple-700 flex project-opening-link project-opening-opacity">
-                    <div className="text-5xl text-black py-1 pt-3 px-4 m-auto">LINK_RDY</div>
+                    <div className="text-2xl sm:text-5xl text-black pt-1 sm:py-1 sm:pt-3 px-0 sm:px-4 m-auto">LINK_RDY</div>
                 </div>
             </div>
             {/* <img src={project.images[1]} alt={project.name} className="max-w-4xl w-full h-auto mx-auto"/> */}
