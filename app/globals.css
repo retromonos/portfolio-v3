@@ -377,9 +377,23 @@
     transition: transform 0.1s ease-in-out;
 }
 
+.hover-project-overlay {
+    opacity: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
 .hover-outer {
 
     transition: all 0.1s ease-in-out;
+
+    * {
+        transition: all 0.1s ease-in-out;
+    }
+
+    .hover-project-scale, .hover-project-overlay {
+        transition: all 0.3s ease-in-out;
+    }
 
     &:hover, &:focus-visible {
         /* transform: translateY(-4px); */
@@ -387,6 +401,15 @@
         .hover-scale {
             transform: scale(1.11);
             transform-origin: center;
+        }
+
+        .hover-project-scale {
+            transform: scale(1.10);
+            transform-origin: center;
+        }
+
+        .hover-project-overlay {
+            opacity: 1;
         }
     }
 }

@@ -51,11 +51,13 @@ export default function ProjectsPage() {
                                 <Globe className="my-auto"/>
                             </Link>
                         </div>
-                        <Link href={`/projects/${slugify(project.name)}`} aria-label={`View ${project.name} details`}>
-                            <div className="relative w-full h-64">
-                                <img src={project.images[1]} alt={project.name} className="absolute w-full h-64 object-cover bg-neutral-600"/>
-                                <div className="relative w-full flex flex-col justify-between">
-                                    
+                        <Link href={`/projects/${slugify(project.name)}`} aria-label={`View ${project.name} details`} className="hover-outer">
+                            <div className="relative w-full h-64 bg-neutral-600 overflow-hidden">
+                                <img src={project.images[1]} alt={project.name} className="absolute w-full h-64 object-cover hover-project-scale bg-neutral-600"/>
+                                <div className="hover-project-overlay absolute inset-0 bg-black/25">
+                                    <div className="absolute hero-overlay-half2 w-full h-full"></div>
+                                </div>
+                                <div className="relative w-full flex flex-col justify-between">  
                                     <div className="relative flex flex-row w-full h-56 justify-end items-end">
                                         <h2 className="font-shapiro-wide w-fit h-fit font-bold align-middle bg-neutral-600 text-white rounded-tl-xl pl-4 px-3 py-1 pt-1.5">{project.role}</h2>
                                     </div>

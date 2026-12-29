@@ -1,5 +1,5 @@
 "use client"
-import { useParams } from 'next/navigation'
+import { redirect, useParams } from 'next/navigation'
 import { projects } from '../../json/projects.json'
 import { slugify } from '../../../lib/utils'
 import Marquee from 'react-fast-marquee'
@@ -12,13 +12,10 @@ import 'react-multi-carousel/lib/styles.css';
 export default function ProjectTemplate() {
     const { slug } = useParams()
 
-
     const project = projects.find(p => slugify(p.name) === slug)
 
     if(!project) {
-        return <div className="bg-neutral-800/50 min-h-[calc(100vh-180px)] flex items-center justify-center">
-            <p className="text-white">Project not found</p>
-        </div>
+        redirect('/projects')
     }
 
     return (
