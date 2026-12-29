@@ -43,7 +43,7 @@ export default function ProjectTemplate() {
                     </Marquee>
                 </div>
             </header>
-            <main className="max-w-4xl mx-auto bg-neutral-800 font-shapiro text-white p-4 lg:p-8 py-8 relative">
+            <main className="max-w-4xl mx-auto bg-neutral-800 min-h-[calc(100vh-500px)] font-shapiro text-white p-4 lg:p-8 py-8 relative">
                 <p className="mb-8">
                     {project.description}
                 </p>
