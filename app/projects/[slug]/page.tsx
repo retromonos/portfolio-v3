@@ -1,0 +1,114 @@
+"use client"
+import { useParams } from 'next/navigation'
+import { projects } from '../../json/projects.json'
+import { slugify } from '../../../lib/utils'
+import Marquee from 'react-fast-marquee'
+import Link from 'next/link'
+import { ArrowLeft } from 'lucide-react'
+
+import Carousel from 'react-multi-carousel';
+import 'react-multi-carousel/lib/styles.css';
+
+export default function ProjectTemplate() {
+    const { slug } = useParams()
+
+
+    const project = projects.find(p => slugify(p.name) === slug)
+
+    if(!project) {
+        return <div className="bg-neutral-800/50 min-h-[calc(100vh-180px)] flex items-center justify-center">
+            <p className="text-white">Project not found</p>
+        </div>
+    }
+
+    return (
+        <div className="bg-neutral-800/50">
+            {/* <img src={project.images[1]} alt={project.name} className="max-w-4xl w-full h-auto mx-auto"/> */}
+            <header className="max-w-4xl mx-auto p-4 lg:p-8 py-8 bg-purple-950 relative min-h-80 flex flex-col justify-end">
+                <div className="absolute hero-overlay w-full h-full top-0 left-0"></div>
+                <h1 className="text-4xl mb-8 relative text-white font-interference">{project.name}</h1>
+                <Link href="/projects" className="absolute top-4 left-0 lg:-left-2 lg:hover:-translate-x-2 transition-all flex flex-row gap-1 font-mono">
+                    <ArrowLeft className="text-black bg-white p-1 size-8" />
+                    <div className="bg-white text-black px-3 pr-4 py-1 rounded-r-xl">
+                        BACK
+                    </div>
+                </Link>
+                <div className="absolute bottom-0 left-0 w-full h-8">
+                    <Marquee
+                    autoFill={true}
+                    direction="right"
+                    pauseOnHover={true}
+                    className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white overflow-hidden"
+                    >
+                        <span className="py-2">
+                            {`..//${project.tools.join("..").toUpperCase()}`}
+                        </span>
+                    </Marquee>
+                </div>
+            </header>
+            <main className="max-w-4xl mx-auto bg-neutral-800 font-shapiro text-white p-4 lg:p-8 py-8 relative">
+                <p className="mb-8">
+                    {project.description}
+                </p>
+                <div className="bg-neutral-900 rounded-xl mb-4">
+                    <h2 className="font-bold font-shapiro-wide bg-neutral-600 rounded-t-xl px-4 py-1">
+                        {`GALLERY (${project.images.length})`}
+                    </h2>
+                    <Carousel
+                    additionalTransfrom={0}
+                    arrows
+                    autoPlaySpeed={3000}
+                    centerMode={false}
+                    className="bg-neutral-950 hero-overlay-half2 rounded-b-xl py-8"
+                    containerClass="carousel-container"
+                    dotListClass=""
+                    draggable
+                    focusOnSelect={false}
+                    infinite
+                    itemClass="my-auto select-none"
+                    keyBoardControl
+                    minimumTouchDrag={80}
+                    renderButtonGroupOutside={false}
+                    renderDotsOutside={false}
+                    responsive={{
+                        desktop: {
+                            breakpoint: {
+                                max: 3000,
+                                min: 1024
+                            },
+                            items: 2,
+                            partialVisibilityGutter: 40
+                        },
+                        mobile: {
+                            breakpoint: {
+                                max: 640,
+                                min: 0
+                            },
+                            items: 1,
+                            partialVisibilityGutter: 30
+                        },
+                        tablet: {
+                            breakpoint: {
+                                max: 1024,
+                                min: 640
+                            },
+                            items: 2,
+                            partialVisibilityGutter: 30
+                        }
+                    }}
+                    showDots={false}
+                    sliderClass=""
+                    slidesToSlide={1}
+                    swipeable
+                    >
+                        {project.images.map((image, index) => (
+                            <img key={index} src={image} alt={`${project.name} screenshot ${index + 1}`} className="w-full h-60 object-contain"/>
+                        ))}
+                    </Carousel>
+                </div>
+                
+                
+            </main>
+        </div>
+    )
+}

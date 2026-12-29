@@ -40,7 +40,7 @@ export default function ExperiencePage() {
                 }
                 </Marquee>
             </section>
-            <section id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
+            <main id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
                 {jobs.map((job, index) => (
                     <article key={index} className="flex flex-col text-black gap-4">
                         <div className="flex sm:hidden flex-row gap-1 mr-auto">
@@ -78,7 +78,7 @@ export default function ExperiencePage() {
                         </div>
                     </article>
                 ))}
-            </section>
+            </main>
         </>
     );
 }

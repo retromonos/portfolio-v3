@@ -1,10 +1,9 @@
-import { Mail, GithubIcon, LinkedinIcon, FileText, Globe } from "lucide-react";
+import { Globe } from "lucide-react";
 import Marquee from "react-fast-marquee";
 import HeroRow from "../components/heroRow";
 import { projects } from "../json/projects.json";
-import LatticeFrame from "../components/latticeFrame";
 import Link from "next/link";
-import JobBullets from "../components/jobBullets";
+import { slugify } from "@/lib/utils";
 
 export default function ProjectsPage() {
     return (
@@ -42,7 +41,7 @@ export default function ProjectsPage() {
                 }
                 </Marquee>
             </section>
-            <section id="projects" className="w-full max-w-4xl mx-auto flex flex-col lg:grid lg:grid-cols-2 gap-4 mt-8 mb-12 px-4 lg:px-0">
+            <main id="projects" className="w-full max-w-4xl mx-auto flex flex-col lg:grid lg:grid-cols-2 gap-4 mt-8 mb-12 px-4 lg:px-0">
                 {projects.map((project, index) => (
                     <article key={index} className="flex flex-col relative justify-start mb-8">
                         <div className="flex flex-row gap-1 h-8 mb-2">
@@ -52,33 +51,33 @@ export default function ProjectsPage() {
                                 <Globe className="my-auto"/>
                             </Link>
                         </div>
-                        <div className="relative w-full h-64">
-                            <img src={project.images[1]} alt={project.name} className="absolute w-full h-64 object-cover bg-neutral-600"/>
-                            {/* <div className="absolute w-full h-64 object-cover bg-black/25"/>
-                            <div className="absolute w-full h-64 object-cover hero-overlay"/> */}
-                            <div className="relative w-full flex flex-col justify-between">
-                                
-                                <div className="relative flex flex-row w-full h-56 justify-end items-end">
-                                    <h2 className="font-shapiro-wide w-fit h-fit font-bold align-middle bg-neutral-600 text-white rounded-tl-xl pl-4 px-3 py-1 pt-1.5">{project.role}</h2>
+                        <Link href={`/projects/${slugify(project.name)}`} aria-label={`View ${project.name} details`}>
+                            <div className="relative w-full h-64">
+                                <img src={project.images[1]} alt={project.name} className="absolute w-full h-64 object-cover bg-neutral-600"/>
+                                <div className="relative w-full flex flex-col justify-between">
+                                    
+                                    <div className="relative flex flex-row w-full h-56 justify-end items-end">
+                                        <h2 className="font-shapiro-wide w-fit h-fit font-bold align-middle bg-neutral-600 text-white rounded-tl-xl pl-4 px-3 py-1 pt-1.5">{project.role}</h2>
+                                    </div>
+                                    <Marquee
+                                    autoFill={true}
+                                    direction="right"
+                                    pauseOnHover={true}
+                                    className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white overflow-hidden"
+                                    >
+                                        <span className="py-2">
+                                            {`..//${project.tools.join("..").toUpperCase()}`}
+                                        </span>
+                                    </Marquee>
                                 </div>
-                                <Marquee
-                                autoFill={true}
-                                direction="right"
-                                pauseOnHover={true}
-                                className="h-8 w-full bg-purple-700 font-mono tracking-wider text-white overflow-hidden"
-                                >
-                                    <span className="py-2">
-                                        {`..//${project.tools.join("..").toUpperCase()}`}
-                                    </span>
-                                </Marquee>
                             </div>
-                        </div>
-                        <div className="mt-2 w-full p-4 rounded-b-xl bg-purple-700">
-                            <p className="text-white font-shapiro">{project.description}</p>
-                        </div>
+                            <div className="mt-2 w-full p-4 rounded-b-xl bg-purple-700">
+                                <p className="text-white font-shapiro">{project.description}</p>
+                            </div>
+                        </Link>
                     </article>
                 ))}
-            </section>
+            </main>
         </>
     );
 }
