@@ -24,3 +24,14 @@ export const inspirationContent = [
         height: 187,
     },
 ];
+
+export const musicContent = [
+    {
+        title: "Bauhaus",
+        description: "In the Flat Field",
+        src: "/music/BauhausFlatField.jpg",
+        alt: "Bauhaus In the Flat Field Album Cover",
+        width: 128,
+        height: 128,    
+    }
+];

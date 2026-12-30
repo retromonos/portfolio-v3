@@ -491,6 +491,10 @@
 
     &.plus-green {
         --fg: #343D24;
+
+        &.plus-deep {
+            --fg: oklch(64.8% 0.2 131.684);
+        }
     }
 
     &.plus-purple {
@@ -498,6 +502,16 @@
 
         &.plus-deep {
             --fg: oklch(38.1% 0.176 304.987);
+        }
+    }
+
+    &.plus-bg-light {
+        --bg: var(--color-neutral-700);
+
+        &.plus-purple {
+            &.plus-deep {
+                --fg: oklch(71.4% 0.203 305.504);
+            }
         }
     }
 

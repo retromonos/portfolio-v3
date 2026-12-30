@@ -7,6 +7,7 @@ import { useRef } from "react";
 export default function InspirationImage({
   inspiration,
   imgClass,
+  disabled,
 }: {
   inspiration: {
     title: string;
@@ -16,6 +17,7 @@ export default function InspirationImage({
     width?: number;
     height?: number;
   };
+  disabled?: boolean;
   imgClass?: string;
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -27,7 +29,8 @@ export default function InspirationImage({
         aria-label={`See more: ${inspiration.alt}`}
         aria-haspopup="dialog"
         onClick={() => dialogRef.current?.showModal()}
-        className="overflow-hidden relative hover-outer w-fit h-fit cursor-pointer block focus-visible:outline-2 focus-visible:outline-offset-4"
+        disabled={disabled}
+        className={`overflow-hidden relative hover-outer w-fit h-fit block focus-visible:outline-2 focus-visible:outline-offset-4 ${disabled ? "cursor-help" : "cursor-pointer"}`}
       >
         <Image
           src={inspiration.src}
@@ -38,8 +41,11 @@ export default function InspirationImage({
         />
         <div className="absolute top-0 left-0 w-full h-full hover-project-overlay">
           <div className="absolute top-0 left-0 w-full h-full bg-plus plus-green opacity-50" />
-          <div className="absolute bottom-0 left-0 w-full h-full flex items-end p-2">
+          <div className={`${disabled ? "items-start flex-col" : "items-end"} absolute bottom-0 left-0 w-full h-full flex p-2`}>
             <p className="text-white font-shapiro-wide font-bold">{inspiration.title}</p>
+            {disabled && (
+                <p className="text-white font-shapiro text-sm w-full text-left">{inspiration.description}</p>
+            )}
           </div>
         </div>
       </button>

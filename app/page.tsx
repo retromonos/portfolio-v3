@@ -11,7 +11,7 @@ import HeroRow from "./components/heroRow";
 import LatticeFrame from "./components/latticeFrame";
 import Image from "next/image";
 import PageReveal from "./components/pageReveal";
-import { inspirationContent } from "@/lib/inspirationContent";
+import { inspirationContent, musicContent } from "@/lib/inspirationContent";
 
 export default function Home() {
   return (
@@ -154,9 +154,14 @@ export default function Home() {
                 <InspirationImage inspiration={inspirationContent[2]} imgClass="w-89 h-fit" />
                 <InspirationImage inspiration={inspirationContent[1]} imgClass="w-89 h-fit" />
               </div>
+              <div className="grow bg-plus plus-bg-light plus-deep plus-green opacity-75"/>
             </div>
           </section>
-          <section id="music" className="flex flex-col gap-8 px-4 lg:px-0">
+          <section id="music" className="flex flex-col gap-2 px-4 lg:px-0">
+            <div className="flex flex-row gap-2 h-32">
+              <div className="grow bg-plus plus-bg-light plus-deep plus-purple opacity-75"/>
+              <InspirationImage inspiration={musicContent[0]} disabled imgClass="w-32 h-32" />
+            </div>
             <h2 className="font-shapiro-wide font-bold bg-neutral-600 text-white rounded-b-xl p-1 px-4">FAVORITE MUSIC (WIP)</h2>
           </section>
         </main>
