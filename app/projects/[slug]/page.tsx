@@ -23,10 +23,18 @@ export default function ProjectTemplate() {
             <div aria-hidden="true" className="project-opening-overlay bg-neutral-900 flex py-32 font-interference">
                 <div className="absolute inset-0 bg-plus plus-purple project-opening-opacity"></div>
                 {/* <div className="absolute inset-0 hero-overlay2 project-opening-opacity"></div> */}
-                <div className="hidden sm:block absolute w-54 bg-purple-700 top-0 left-0 p-4 text-lg">▣▦ CONNECTING..</div>
-                <div className="hidden sm:block absolute w-54 bg-purple-700 bottom-0 left-0 p-4 text-lg">▣▦ CONNECTING..</div>
-                <div className="hidden sm:block absolute w-54 bg-purple-700 top-0 right-0 p-4 text-lg">CONNECTING.. ▦▣</div>
-                <div className="hidden sm:block absolute w-54 bg-purple-700 bottom-0 right-0 p-4 text-lg">CONNECTING.. ▦▣</div>
+                <div className="absolute bg-purple-700 top-0 left-0 p-4 text-lg">
+                    ▣▦ <span className='hidden sm:inline'>CONNECTING..</span>
+                </div>
+                <div className="absolute bg-purple-700 bottom-0 left-0 p-4 text-lg">
+                    ▣▦ <span className='hidden sm:inline'>CONNECTING..</span>
+                </div>
+                <div className="absolute bg-purple-700 top-0 right-0 p-4 text-lg">
+                    <span className='hidden sm:inline'>CONNECTING..</span> ▦▣
+                </div>
+                <div className="absolute bg-purple-700 bottom-0 right-0 p-4 text-lg">
+                    <span className='hidden sm:inline'>CONNECTING..</span> ▦▣
+                </div>
                 <div className="m-auto min-w-fit py-2 px-8 bg-purple-700 flex project-opening-link project-opening-opacity">
                     <div className="text-2xl sm:text-5xl text-black pt-1 sm:py-1 sm:pt-3 px-0 sm:px-4 m-auto">LINK_RDY</div>
                 </div>

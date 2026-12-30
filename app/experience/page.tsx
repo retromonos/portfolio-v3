@@ -22,7 +22,7 @@ export default function ExperiencePage() {
                         <HeroRow data={[0, 1, 0, 0, 1]}></HeroRow>
                         <HeroRow data={[0, 1, 1, 1, 1]}></HeroRow>
                     </div>
-                    <h1 className="font-interference text-lime-300 text-3xl sm:text-5xl bg-transparent my-auto mx-auto sm:mx-4 lg:mx-0">
+                    <h1 className="relative font-interference text-lime-300 text-3xl sm:text-5xl bg-transparent my-auto mx-auto sm:mx-4 lg:mx-0">
                         Experience
                     </h1>
                 </div>

@@ -23,7 +23,7 @@ export default function ProjectsPage() {
                         <HeroRow data={[0, 2, 0, 2]}></HeroRow>
                     </div>
 
-                    <h1 className="font-interference text-purple-300 text-3xl sm:text-5xl bg-transparent my-auto mx-auto sm:mx-4 lg:mx-0">
+                    <h1 className="relative font-interference text-purple-300 text-3xl sm:text-5xl bg-transparent my-auto mx-auto sm:mx-4 lg:mx-0">
                         Projects
                     </h1>
                 </div>
