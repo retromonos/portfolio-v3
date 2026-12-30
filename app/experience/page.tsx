@@ -5,6 +5,7 @@ import { jobs } from "../json/experience.json";
 import JobBullets from "../components/jobBullets";
 import Link from "next/link";
 import LatticeFrame from "../components/latticeFrame";
+import PageReveal from "../components/pageReveal";
 
 export default function ExperiencePage() {
     return (
@@ -40,45 +41,47 @@ export default function ExperiencePage() {
                 }
                 </Marquee>
             </section>
-            <main id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
-                {jobs.map((job, index) => (
-                    <article key={index} className="flex flex-col text-black gap-4">
-                        <div className="flex sm:hidden flex-row gap-1 mr-auto">
-                            <Link target="_blank" href={job.links[0]} aria-label={`Visit ${job.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
-                                <Globe className="my-auto"/>
-                            </Link>
-                            <p className="mt-auto ml-auto h-full bg-white rounded-r-xl font-mono px-3 py-1">{job.time}</p>
-                        </div>
-                        <div className="flex flex-row gap-2 w-full">
-                            <div className="flex flex-row gap-2 justify-end items-end">
-                                <img src={job.logo} alt={job.name} className="w-19 h-19 object-cover"/>
-                                <div className="flex flex-col gap-0 justify-end items-start">
-                                    <h2 className="font-interference w-fit h-fit text-xl bg-lime-700 rounded-tr-lg text-white px-3 py-1 pt-1.5">{job.name}</h2>
-                                    <h2 className="font-shapiro-wide w-fit h-fit font-bold text-lg align-middle bg-neutral-600 text-white rounded-r-xl pr-4 px-3 py-1 pt-1.5">{job.title}</h2>
-                                </div>
-                            </div>
-
-                            <div className="ml-auto mt-auto hidden sm:flex flex-row gap-1">
-                                <p className="mt-auto ml-auto h-full bg-white rounded-l-xl font-mono px-3 py-1">{job.time}</p>
+            <PageReveal>
+                <main id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
+                    {jobs.map((job, index) => (
+                        <article key={index} className="flex flex-col text-black gap-4">
+                            <div className="flex sm:hidden flex-row gap-1 mr-auto">
                                 <Link target="_blank" href={job.links[0]} aria-label={`Visit ${job.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
                                     <Globe className="my-auto"/>
                                 </Link>
+                                <p className="mt-auto ml-auto h-full bg-white rounded-r-xl font-mono px-3 py-1">{job.time}</p>
                             </div>
-                        </div>
-                        <div className="flex flex-col gap-2 bg-transparent rounded-b-xl">
-                            <JobBullets bullets={job.bullets} defaultOpen={index == 0} />
-                            {
-                            job.description && (
-                            <div className="flex flex-col md:flex-row gap-8 p-4 w-full bg-lime-700 text-white rounded-b-xl">
-                                <div className="flex flex-col gap-2 my-auto">
-                                    <h3 className="font-shapiro" dangerouslySetInnerHTML={{ __html: job.description }}></h3>
+                            <div className="flex flex-row gap-2 w-full">
+                                <div className="flex flex-row gap-2 justify-end items-end">
+                                    <img src={job.logo} alt={job.name} className="w-19 h-19 object-cover"/>
+                                    <div className="flex flex-col gap-0 justify-end items-start">
+                                        <h2 className="font-interference w-fit h-fit text-xl bg-lime-700 rounded-tr-lg text-white px-3 py-1 pt-1.5">{job.name}</h2>
+                                        <h2 className="font-shapiro-wide w-fit h-fit font-bold text-lg align-middle bg-neutral-600 text-white rounded-r-xl pr-4 px-3 py-1 pt-1.5">{job.title}</h2>
+                                    </div>
+                                </div>
+
+                                <div className="ml-auto mt-auto hidden sm:flex flex-row gap-1">
+                                    <p className="mt-auto ml-auto h-full bg-white rounded-l-xl font-mono px-3 py-1">{job.time}</p>
+                                    <Link target="_blank" href={job.links[0]} aria-label={`Visit ${job.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
+                                        <Globe className="my-auto"/>
+                                    </Link>
                                 </div>
                             </div>
-                            )}
-                        </div>
-                    </article>
-                ))}
-            </main>
+                            <div className="flex flex-col gap-2 bg-transparent rounded-b-xl">
+                                <JobBullets bullets={job.bullets} defaultOpen={index == 0} />
+                                {
+                                job.description && (
+                                <div className="flex flex-col md:flex-row gap-8 p-4 w-full bg-lime-700 text-white rounded-b-xl">
+                                    <div className="flex flex-col gap-2 my-auto">
+                                        <h3 className="font-shapiro" dangerouslySetInnerHTML={{ __html: job.description }}></h3>
+                                    </div>
+                                </div>
+                                )}
+                            </div>
+                        </article>
+                    ))}
+                </main>
+            </PageReveal>
         </>
     );
 }

@@ -3,6 +3,29 @@
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
+
+.page-reveal-defs {
+    position: absolute;
+    pointer-events: none;
+}
+
+/* Prevent a pre-hydration flash; fail open if JavaScript never initializes. */
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+    .page-reveal:not([data-reveal]) {
+        animation: page-reveal-pending 1.2s step-end both;
+    }
+}
+
+@keyframes page-reveal-pending {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-reveal {
+        clip-path: none !important;
+    }
+}
 /* lime300 = #bbf451 */
 @theme inline {
     --color-background: var(--background);

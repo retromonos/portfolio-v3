@@ -28,6 +28,7 @@ import HeroRow from "./components/heroRow";
 import LatticeFrame from "./components/latticeFrame";
 import HeroSquare from "./components/heroSquare";
 import Image from "next/image";
+import PageReveal from "./components/pageReveal";
 
 export default function Home() {
   return (
@@ -103,59 +104,61 @@ export default function Home() {
           ASSERT//&nbsp;SOFTWARE_ENGINEER..FULLSTACK_DEVELOPER..FRONT_END_DESIGNER::::
         </Marquee>
       </section>
-      <main
-        className="relative pb-16 min-h-[calc(100vh-500px)] flex text-neutral-800 w-full max-w-4xl
-        flex-col bg-transparent"
-      >
-        <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-4 lg:px-0">
-          <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
-            <LatticeFrame className="w-fit h-fit mx-auto shrink-0">
-              <Image
-                src="/Portrait3.webp"
-                alt="Profile"
-                className="w-60 object-cover"
-                width={320}
-                height={320}
-              />
-            </LatticeFrame>
-            <div className="flex flex-col grow gap-2">
-              <div className="flex flex-row gap-2 mb-4">
-                <LatticeFrame variant={2}>
-                  <div className="font-interference text-3xl bg-white p-4 pb-3 pr-2.5">Hello!</div>
-                </LatticeFrame>
-              </div>
-
-              <LatticeFrame variant={3} className="w-full mb-auto">
-                <div className="flex flex-col gap-2 bg-white w-full text-black p-6 px-4">
-                  <p className="font-shapiro">I&apos;m <b>Luke Cullen</b>, a software and design engineer currently working at UCF&apos;s Center for Distributed Learning.</p>
-                </div>
+      <PageReveal>
+        <main
+          className="relative pb-16 min-h-[calc(100vh-500px)] flex text-neutral-800 w-full max-w-4xl
+          flex-col bg-transparent"
+        >
+          <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-4 lg:px-0">
+            <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
+              <LatticeFrame className="w-fit h-fit mx-auto shrink-0">
+                <Image
+                  src="/Portrait3.webp"
+                  alt="Profile"
+                  className="w-60 object-cover"
+                  width={320}
+                  height={320}
+                />
               </LatticeFrame>
-
-              <div className="flex flex-col gap-0 mt-4">
-                <div className="flex flex-col lg:flex-row gap-0 w-full">
-                  <Link href="/experience" className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-2 text-white">
-                    <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay"/>
-                    <p className="relative z-10 font-mono text-left w-full flex">
-                      See my experience!
-                      <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
-                    </p>
-                  </Link>
-                  <Link href="/projects" className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-2 text-white">
-                    <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay2"/>
-                    <p className="relative z-10 font-mono text-left w-full flex">
-                      See my projects!
-                      <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
-                    </p>
-                  </Link>
+              <div className="flex flex-col grow gap-2">
+                <div className="flex flex-row gap-2 mb-4">
+                  <LatticeFrame variant={2}>
+                    <div className="font-interference text-3xl bg-white p-4 pb-3 pr-2.5">Hello!</div>
+                  </LatticeFrame>
                 </div>
-                <div className="flex flex-col gap-2 bg-neutral-600 text-white rounded-b-xl p-1 px-4">
-                  <p className="font-shapiro-wide font-bold">QUICK LINKS</p>
+
+                <LatticeFrame variant={3} className="w-full mb-auto">
+                  <div className="flex flex-col gap-2 bg-white w-full text-black p-6 px-4">
+                    <p className="font-shapiro">I&apos;m <b>Luke Cullen</b>, a software and design engineer currently working at UCF&apos;s Center for Distributed Learning.</p>
+                  </div>
+                </LatticeFrame>
+
+                <div className="flex flex-col gap-0 mt-4">
+                  <div className="flex flex-col lg:flex-row gap-0 w-full">
+                    <Link href="/experience" className="hover-outer hover:bg-lime-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-lime-950 border-lime-800 border-8 h-fit p-2 text-white">
+                      <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay"/>
+                      <p className="relative z-10 font-mono text-left w-full flex">
+                        See my experience!
+                        <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
+                      </p>
+                    </Link>
+                    <Link href="/projects" className="hover-outer hover:bg-purple-900 cursor-pointer relative overflow-hidden w-full font-shapiro text-lg bg-purple-950 border-purple-800 border-8 h-fit p-2 text-white">
+                      <div className="hover-scale absolute w-full h-full top-0 left-0 hero-overlay2"/>
+                      <p className="relative z-10 font-mono text-left w-full flex">
+                        See my projects!
+                        <svg xmlns="http://www.w3.org/2000/svg" className="inline-flex ml-auto my-auto -scale-x-100" aria-hidden viewBox="0 0 24 24" height="28px" width="28px" fill="currentColor"><path d="M17.6,18L8,8.4V17H6V5H18V7H9.4L19,16.6L17.6,18Z"/></svg>
+                      </p>
+                    </Link>
+                  </div>
+                  <div className="flex flex-col gap-2 bg-neutral-600 text-white rounded-b-xl p-1 px-4">
+                    <p className="font-shapiro-wide font-bold">QUICK LINKS</p>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
-      </main>
+          </section>
+        </main>
+      </PageReveal>
     </div>
   );
 }
