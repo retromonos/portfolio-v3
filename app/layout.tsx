@@ -125,7 +125,6 @@ export default function RootLayout({
               </div>
             </div>
           </div>
-          <div className="absolute footer-overlay w-full h-full top-0 pointer-events-none z-10" />
         </footer>
         </PageReveal>
       </body>
