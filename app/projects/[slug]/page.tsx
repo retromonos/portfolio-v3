@@ -4,7 +4,7 @@ import { projects } from '../../json/projects.json'
 import { slugify } from '../../../lib/utils'
 import Marquee from 'react-fast-marquee'
 import Link from 'next/link'
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, Globe, Trophy } from 'lucide-react'
 
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
@@ -34,7 +34,15 @@ export default function ProjectTemplate() {
             {/* <img src={project.images[1]} alt={project.name} className="max-w-4xl w-full h-auto mx-auto"/> */}
             <header className="max-w-4xl mx-auto p-4 lg:p-8 py-8 bg-purple-950 relative min-h-80 flex flex-col justify-end">
                 <div className="absolute hero-overlay w-full h-full top-0 left-0"></div>
-                <h1 className="text-4xl mb-8 relative text-white font-interference">{project.name}</h1>
+                <div className="relative flex flex-row gap-2 mb-2">
+                    <Link target="_blank" href={project.link} aria-label={`Visit ${project.name} website`} className="text-white size-4 inline-flex hover:scale-110 transition-transform">
+                        <Globe className="my-auto"/>
+                    </Link>
+                    <p className="text-white my-auto font-mono">{project.time}</p>
+                </div>
+                <h1 className="text-4xl mb-8 relative text-white font-interference">
+                    {project.name}
+                </h1>
                 <Link href="/projects" className="absolute top-4 left-0 lg:-left-2 lg:hover:-translate-x-2 transition-all flex flex-row gap-1 font-mono">
                     <ArrowLeft className="text-black bg-white p-1 size-8" />
                     <div className="bg-white text-black px-3 pr-4 py-1 rounded-r-xl">
@@ -55,6 +63,22 @@ export default function ProjectTemplate() {
                 </div>
             </header>
             <main className="max-w-4xl mx-auto bg-neutral-800 min-h-[calc(100vh-500px)] font-shapiro text-white p-4 lg:p-8 py-8 relative">
+                {
+                    project.prize && project.prize.length > 0 && (
+                        <div className="flex flex-row gap-1 flex-wrap shrink-0 mb-6">
+                            <p className="text-black rounded-l-xl p-1 pl-1.5 pr-1 bg-white font-shapiro-wide flex flex-row gap-1 w-fit">
+                                <Trophy className="my-auto size-4"/>
+                            </p>
+                            {
+                                project.prize.map((prize, index) => (
+                                    <p key={index} className="text-black p-1 pl-1.5 pr-2 bg-white font-mono flex flex-row gap-1 w-fit">
+                                        <span className="mt-px">{prize}</span>
+                                    </p>
+                                ))
+                            }
+                        </div>
+                    )
+                }
                 <p className="mb-8">
                     {project.description}
                 </p>

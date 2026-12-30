@@ -1,4 +1,4 @@
-import { Globe } from "lucide-react";
+import { Globe, Star, Trophy } from "lucide-react";
 import Marquee from "react-fast-marquee";
 import HeroRow from "../components/heroRow";
 import { projects } from "../json/projects.json";
@@ -46,9 +46,18 @@ export default function ProjectsPage() {
                 <main id="projects" className="w-full max-w-4xl mx-auto flex flex-col lg:grid lg:grid-cols-2 gap-4 mt-8 mb-12 px-4 lg:px-0">
                     {projects.map((project, index) => (
                         <article key={index} className="flex flex-col relative justify-start mb-8">
-                            <div className="flex flex-row gap-1 h-8 mb-2">
-                                <h2 className="text-white mr-auto text-xl px-3 py-1 bg-purple-900 font-interference">{project.name}</h2>
-                                <p className="h-full bg-white rounded-l-xl font-mono px-3 py-1">{project.time}</p>
+                            <div className="flex flex-row-reverse sm:flex-row gap-1 h-8 mb-2">
+                                <div className="flex flex-row gap-1 mr-auto">
+                                    <h2 className="text-white text-xl px-2 py-1 bg-purple-700 font-interference">{project.name}</h2>
+                                    {
+                                    project.prize && project.prize.length > 0 && (
+                                    <p className="text-white rounded-r-xl p-1 pl-1.5 pr-2 bg-purple-700 font-shapiro-wide flex flex-row gap-1">
+                                        <Trophy className="my-auto size-4"/>
+                                        <span className="mt-px">{project.prize.length}</span>
+                                    </p>
+                                    )}
+                                </div>
+                                <p className="hidden sm:block h-full bg-white rounded-l-xl font-mono px-3 py-1">{project.time}</p>
                                 <Link target="_blank" href={project.link} aria-label={`Visit ${project.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
                                     <Globe className="my-auto"/>
                                 </Link>
@@ -57,8 +66,8 @@ export default function ProjectsPage() {
                                 <div className="relative w-full h-64 bg-neutral-600 overflow-hidden">
                                     <img src={project.images[1]} alt={project.name} className="absolute w-full h-64 object-cover hover-project-scale bg-neutral-600"/>
                                     <div className="hover-project-overlay absolute inset-0">
-                                        <div className="absolute bg-plus plus-purple plus-deep opacity-75 w-full h-full"></div>
-                                        <span className="top-4 left-4 font-shapiro-wide font-bold text-white absolute z-10" aria-hidden="true">SEE MORE</span>
+                                        <div className="absolute bg-plus plus-purple opacity-50 w-full h-full"></div>
+                                        <span className="top-2 left-2 font-shapiro-wide font-bold text-white absolute z-10" aria-hidden="true">SEE MORE</span>
                                     </div>
                                     <div className="relative w-full flex flex-col justify-between">  
                                         <div className="relative flex flex-row w-full h-56 justify-end items-end">

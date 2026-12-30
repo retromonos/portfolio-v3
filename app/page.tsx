@@ -1,34 +1,17 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import InspirationImage from "./components/inspirationImage";
 import Marquee from "react-fast-marquee";
-import BlockHeader from "./components/header";
-import { projects } from "./json/projects.json";
-import { jobs } from "./json/experience.json";
 import {
-  Briefcase,
   FileText,
   GithubIcon,
-  Globe,
-  HomeIcon,
-  ImageIcon,
   LinkedinIcon,
   Mail,
-  Map,
-  Wrench,
 } from "lucide-react";
-import GalleryModal from "./components/gallerymodal";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 import HeroRow from "./components/heroRow";
 import LatticeFrame from "./components/latticeFrame";
-import HeroSquare from "./components/heroSquare";
 import Image from "next/image";
 import PageReveal from "./components/pageReveal";
+import { inspirationContent } from "@/lib/inspirationContent";
 
 export default function Home() {
   return (
@@ -107,7 +90,7 @@ export default function Home() {
       <PageReveal>
         <main
           className="relative pb-16 min-h-[calc(100vh-500px)] flex text-neutral-800 w-full max-w-4xl
-          flex-col bg-transparent"
+          flex-col bg-transparent gap-20"
         >
           <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-4 lg:px-0">
             <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
@@ -123,7 +106,7 @@ export default function Home() {
               <div className="flex flex-col grow gap-2">
                 <div className="flex flex-row gap-2 mb-4">
                   <LatticeFrame variant={2}>
-                    <div className="font-interference text-3xl bg-white p-4 pb-3 pr-2.5">Hello!</div>
+                    <h2 className="font-interference text-3xl bg-white p-4 pb-3 pr-2.5">Hello!</h2>
                   </LatticeFrame>
                 </div>
 
@@ -151,11 +134,30 @@ export default function Home() {
                     </Link>
                   </div>
                   <div className="flex flex-col gap-2 bg-neutral-600 text-white rounded-b-xl p-1 px-4">
-                    <p className="font-shapiro-wide font-bold">QUICK LINKS</p>
+                    <h2 className="font-shapiro-wide font-bold">QUICK LINKS</h2>
                   </div>
                 </div>
               </div>
             </div>
+          </section>
+          <section id="inspiration" className="flex flex-col gap-0 px-4 lg:px-0">
+            <h2 className="font-shapiro-wide font-bold bg-neutral-600 text-white rounded-t-xl p-1 px-4">INSPIRATION (WIP)</h2>
+            <div className="flex flex-col gap-2 bg-white w-full text-black p-6 px-4">
+              <p className="font-shapiro">
+                I believe that software development is an artform in of itself, and that perspective shines throughout my site.
+                The following examples show what inspired me not just in designing this website, but what guided me towards my approach to software development as a whole.
+              </p>
+            </div>
+            <div className="flex flex-row mt-2 gap-2">
+              <InspirationImage inspiration={inspirationContent[0]} imgClass="w-60 h-fit" />
+              <div className="flex flex-col gap-2">
+                <InspirationImage inspiration={inspirationContent[2]} imgClass="w-89 h-fit" />
+                <InspirationImage inspiration={inspirationContent[1]} imgClass="w-89 h-fit" />
+              </div>
+            </div>
+          </section>
+          <section id="music" className="flex flex-col gap-8 px-4 lg:px-0">
+            <h2 className="font-shapiro-wide font-bold bg-neutral-600 text-white rounded-b-xl p-1 px-4">FAVORITE MUSIC (WIP)</h2>
           </section>
         </main>
       </PageReveal>
