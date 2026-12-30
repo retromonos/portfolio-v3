@@ -167,6 +167,15 @@
     background-position: 1px 0px;
 }
 
+.hero-overlay3 {
+    background: transparent;
+    background-image: radial-gradient(
+        rgba(255, 255, 255, 0.101) 1.25px,
+        transparent 0
+    );
+    background-size: 8px 8px;
+    background-position: 1px 0px;
+}
 
 .hero-overlay-deep {
     background: transparent;
@@ -404,7 +413,7 @@
         &.hero-overlay-deep {
             transform: scaleX(-1) translateX(-2px);
             background-image: radial-gradient(
-                rgba(160, 77, 246, 1) 1.25px,
+                rgba(160, 77, 246, 1) 1.251px,
                 /* rgba(177, 237, 83, 1) 1.25px, */
                 transparent 0
             );
@@ -451,6 +460,34 @@
 @keyframes project-opening-link-anim {
     from { width: 0; opacity: 1; }
     to { width: 100%; opacity: 1; }
+}
+
+.bg-plus {
+    --bg: var(--color-neutral-900);
+    --fg: #343D24;
+
+    &.plus-green {
+        --fg: #343D24;
+    }
+
+    &.plus-purple {
+        --fg: #3F295B;
+
+        &.plus-deep {
+            --fg: oklch(38.1% 0.176 304.987);
+        }
+    }
+
+
+    --size: 60px;
+    --plus: 24px;
+    background-color: var(--bg);
+    background-image:
+        linear-gradient(var(--bg) calc(50% - var(--plus) / 2), transparent 0 calc(50% + var(--plus) / 2), var(--bg) 0),
+        linear-gradient(90deg, var(--bg) calc(50% - var(--plus) / 2), transparent 0 calc(50% + var(--plus) / 2), var(--bg) 0),
+        linear-gradient(transparent calc(50% - 1px), var(--fg) 0 calc(50% + 1px), transparent 0),
+        linear-gradient(90deg, transparent calc(50% - 1px), var(--fg) 0 calc(50% + 1px), transparent 0);
+    background-size: var(--size) var(--size);
 }
 
 @media (prefers-reduced-motion: reduce) {

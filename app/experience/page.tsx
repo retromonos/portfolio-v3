@@ -10,7 +10,7 @@ export default function ExperiencePage() {
     return (
         <>
             <section id="title" className="w-full h-80 bg-neutral-900 relative overflow-hidden z-10">
-                <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
+                <div className="hero-overlay3 h-full pointer-events-none absolute w-full top-0 right-0"></div>
                 <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
                     <div className="absolute right-1 bottom-16 flex flex-row">
                         <HeroRow data={[0, 1, 1, 1, 1]}></HeroRow>

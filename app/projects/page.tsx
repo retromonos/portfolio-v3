@@ -9,7 +9,7 @@ export default function ProjectsPage() {
     return (
         <>
             <section id="title" className="w-full h-80 bg-neutral-900 relative overflow-hidden z-10">
-                <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
+                <div className="hero-overlay3 h-full pointer-events-none absolute w-full top-0 right-0"></div>
                 <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
                     <div className="absolute right-1 bottom-16 flex flex-row">
                         <HeroRow data={[2, 0, 2, 0]}></HeroRow>
@@ -54,8 +54,9 @@ export default function ProjectsPage() {
                         <Link href={`/projects/${slugify(project.name)}`} aria-label={`View ${project.name} details`} className="hover-outer">
                             <div className="relative w-full h-64 bg-neutral-600 overflow-hidden">
                                 <img src={project.images[1]} alt={project.name} className="absolute w-full h-64 object-cover hover-project-scale bg-neutral-600"/>
-                                <div className="hover-project-overlay absolute inset-0 bg-black/25">
-                                    <div className="absolute hero-overlay-half2 w-full h-full"></div>
+                                <div className="hover-project-overlay absolute inset-0">
+                                    <div className="absolute bg-plus plus-purple plus-deep opacity-75 w-full h-full"></div>
+                                    <span className="top-4 left-4 font-shapiro-wide font-bold text-white absolute z-10" aria-hidden="true">SEE MORE</span>
                                 </div>
                                 <div className="relative w-full flex flex-col justify-between">  
                                     <div className="relative flex flex-row w-full h-56 justify-end items-end">

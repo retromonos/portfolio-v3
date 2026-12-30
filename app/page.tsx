@@ -34,16 +34,18 @@ export default function Home() {
     <div className="flex flex-col items-center test main-overlay relative stop-animations">
       {/* <div className="fixed main-overlay w-[100vw] h-[100vh] z-5 top-0 pointer-events-none"></div> */}
       <section id="home" className="w-full h-80 bg-neutral-900 relative overflow-hidden z-10">
-        <div className="hero-overlay h-full pointer-events-none absolute w-full top-0 right-0"></div>
+        <div className="hero-overlay3 h-full pointer-events-none absolute w-full top-0 right-0"></div>
         <div className="max-w-4xl w-full mx-auto h-full flex relative p-2 md:p-0">
           <div className="absolute right-1 bottom-16 flex flex-row">
-            <HeroRow data={[0, 2, 2, 2, 0]}></HeroRow>
-            <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
-            <HeroRow data={[2, 2, 1, 2, 2]}></HeroRow>
-            <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
-            <HeroRow data={[2, 2, 2, 2, 2]}></HeroRow>
-            <HeroRow data={[2, 1, 1, 1, 2]}></HeroRow>
-            <HeroRow data={[0, 2, 2, 2, 0]}></HeroRow>
+            <HeroRow data={[1, 0, 1, 0, 1]}></HeroRow>
+            <HeroRow data={[0, 1, 0, 1, 0]}></HeroRow>
+            <HeroRow data={[2, 0, 2, 0, 2]}></HeroRow>
+            <HeroRow data={[0, 2, 0, 2, 0]}></HeroRow>
+            <HeroRow data={[1, 0, 1, 0, 1]}></HeroRow>
+            <HeroRow data={[0, 1, 0, 1, 0]}></HeroRow>
+            <HeroRow data={[2, 0, 2, 0, 2]}></HeroRow>
+            <HeroRow data={[0, 2, 0, 2, 0]}></HeroRow>
+            
           </div>
           <div className="flex flex-col gap-2 w-fit my-auto z-50 mx-auto lg:mx-0">
             <div className="flex flex-row font-shapiro-wide font-bold w-fit">
