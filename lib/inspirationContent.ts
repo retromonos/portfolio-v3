@@ -41,7 +41,7 @@ export const inspirationContent = [
     },
     {
         title: "Thashin Bhuiyan",
-        description: "<p>This is an example description for the inspiration content.</p>",
+        description: "<p>Work in progress! The content will be written soon.</p>",
         src: "/inspirations/ThashinHeader.png",
         alt: "Thashin Bhuiyan's Portfolio Header",
         width: 440,
@@ -49,7 +49,7 @@ export const inspirationContent = [
     },
     {
         title: "Figma Branding",
-        description: "<p>This is an example description for the inspiration content.</p>",
+        description: "<p>Work in progress! The content will be written soon.</p>",
         src: "/inspirations/FigmaBrandBook.png",
         alt: "Figma Brand Book Cover",
         width: 440,
