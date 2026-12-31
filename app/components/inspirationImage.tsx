@@ -57,7 +57,7 @@ export default function InspirationImage({
             dialogRef.current?.close();
           }
         }}
-        className="fixed inset-0 m-auto min-w-4xl max-w-[95vw] max-h-[95dvh] overflow-visible border-0 bg-transparent p-0 text-white backdrop:bg-black/80"
+        className="fixed inset-0 m-auto max-w-4xl max-h-[95dvh] overflow-visible border-0 bg-transparent p-0 text-white backdrop:bg-black/80"
       >
         <div className="relative flex flex-col">
 
@@ -72,10 +72,10 @@ export default function InspirationImage({
                 alt={inspiration.alt}
                 width={inspiration.width ?? 800}
                 height={inspiration.height ?? 600}
-                className="h-auto max-h-100 w-auto max-w-[90vw] object-contain bg-neutral-700"
+                className="h-auto max-h-100 w-4xl object-contain bg-plus plus-green"
             />
             <div className="flex flex-col gap-2 bg-neutral-900">
-                <h3 className="font-interference text-white text-3xl px-4 py-2 pb-1.5 bg-lime-700">{inspiration.title}</h3>
+                <h3 className="font-interference text-white text-xl sm:text-3xl px-4 py-2 pb-1.5 bg-lime-700">{inspiration.title}</h3>
                 <p className="text-white font-shapiro p-4 mb-4">{inspiration.description}</p>
             </div>
         </div>

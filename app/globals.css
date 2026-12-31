@@ -508,6 +508,10 @@
     &.plus-bg-light {
         --bg: var(--color-neutral-700);
 
+        &.plus-green {
+        --fg: oklch(89.7% 0.196 126.665);
+        }
+
         &.plus-purple {
             &.plus-deep {
                 --fg: oklch(71.4% 0.203 305.504);
