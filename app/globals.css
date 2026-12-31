@@ -180,6 +180,16 @@
     background-position: 1px 0px;
 }
 
+.hero-overlay-fill {
+    background: var(--color-neutral-900);
+    background-image: radial-gradient(
+        rgba(177, 237, 83, 0.175) 1.25px,
+        transparent 0
+    );
+    background-size: 8px 8px;
+    background-position: 1px 0px;
+}
+
 .hero-overlay2 {
     background: transparent;
     background-image: radial-gradient(
@@ -509,7 +519,7 @@
         --bg: var(--color-neutral-700);
 
         &.plus-green {
-        --fg: oklch(89.7% 0.196 126.665);
+        --fg: oklch(89.7% 0.196 126.664);
         }
 
         &.plus-purple {
@@ -529,6 +539,58 @@
         linear-gradient(transparent calc(50% - 1px), var(--fg) 0 calc(50% + 1px), transparent 0),
         linear-gradient(90deg, transparent calc(50% - 1px), var(--fg) 0 calc(50% + 1px), transparent 0);
     background-size: var(--size) var(--size);
+}
+
+.article {
+    padding-bottom: 2rem;
+    p {
+        font-family: var(--font-shapiro);
+        font-size: 1rem;
+        line-height: 1.5;
+        color: var(--color-white);
+        margin: 0.6rem 0;
+        padding: 0 1rem;
+    }
+
+    img {
+        max-width: 56rem;
+        width: 100%;
+        margin: 0 auto;
+        padding: 1rem;
+    }
+
+    figure {
+        max-width: 56rem;
+        width: 100%;
+        margin: 1rem auto 1rem auto;
+        padding: 0 1rem 0 1rem;
+        
+
+        img {
+            padding: 0;
+            margin: 0 auto;
+            object-fit: contain;
+        }
+
+        figcaption {
+            font-family: var(--font-geist-mono);
+            color: var(--color-neutral-300);
+            font-size: 0.875rem;
+            padding: 0.25rem 0.5rem;
+            margin-top: 0.5rem;
+        }
+    }
+
+    a {
+        color: var(--color-lime-300);
+        font-family: var(--font-shapiro-wide);
+        font-size: 0.875rem;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
 }
 
 @media (prefers-reduced-motion: reduce) {

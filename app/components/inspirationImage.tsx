@@ -57,16 +57,18 @@ export default function InspirationImage({
             dialogRef.current?.close();
           }
         }}
-        className="fixed inset-0 m-auto max-w-4xl max-h-[95dvh] overflow-visible border-0 bg-transparent p-0 text-white backdrop:bg-black/80"
+        className="fixed inset-0 m-auto max-w-4xl max-h-[95dvh] overflow-visible border-0 bg-transparent px-4 lg:px-0 text-white backdrop:bg-black/80"
       >
-        <div className="relative flex flex-col">
+        <section className="relative flex flex-col">
 
-            <button type="button" onClick={() => dialogRef.current?.close()} className="cursor-pointer absolute top-4 left-0 lg:-left-2 lg:hover:-translate-x-2 transition-all flex flex-row gap-1 font-mono">
+            <button type="button" onClick={() => dialogRef.current?.close()} className="cursor-pointer absolute z-10 top-4 left-0 lg:-left-2 lg:hover:-translate-x-2 transition-all flex flex-row gap-1 font-mono">
                 <ArrowLeft className="text-black bg-white p-1 size-8" />
                 <div className="bg-white text-black px-3 pr-4 py-1 rounded-r-xl">
                     BACK
                 </div>
             </button>
+            <div className="max-h-[95dvh] overflow-y-auto">
+            <header>
             <Image
                 src={inspiration.src}
                 alt={inspiration.alt}
@@ -74,11 +76,12 @@ export default function InspirationImage({
                 height={inspiration.height ?? 600}
                 className="h-auto max-h-100 w-4xl object-contain bg-plus plus-green"
             />
-            <div className="flex flex-col gap-2 bg-neutral-900">
-                <h3 className="font-interference text-white text-xl sm:text-3xl px-4 py-2 pb-1.5 bg-lime-700">{inspiration.title}</h3>
-                <p className="text-white font-shapiro p-4 mb-4">{inspiration.description}</p>
+            <h3 className="font-interference text-white text-xl sm:text-3xl px-4 py-2 pb-1.5 bg-lime-700">{inspiration.title}</h3>
+            </header>
+            <div className="flex flex-col pt-4 bg-neutral-900 text-white font-shapiro article max-w-4xl" 
+              dangerouslySetInnerHTML={{ __html: inspiration.description }}/>
             </div>
-        </div>
+        </section>
       </dialog>
     </>
   );
