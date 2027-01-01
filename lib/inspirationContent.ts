@@ -95,8 +95,42 @@ export const musicContent = [
         title: "Bauhaus",
         description: "In the Flat Field",
         src: "/music/BauhausFlatField.jpg",
-        alt: "Bauhaus In the Flat Field Album Cover",
+        alt: "Bauhaus 'In the Flat Field' Album Cover",
+        width: 128,
+        height: 128,    
+    },
+    {
+        title: "Sorry Mom",
+        description: "babyface",
+        src: "/music/SorryMomBabyface.jpg",
+        alt: "Sorry Mom 'babyface' Album Cover",
+        width: 128,
+        height: 128,    
+    },
+    {
+        title: "Big Thief",
+        description: "Dragon New Warm Mountain I Believe in You",
+        src: "/music/BigThiefDragon.png",
+        alt: "Big Thief 'Dragon New Warm Mountain I Believe in You' Album Cover",
+        width: 128,
+        height: 128,    
+    },
+    {
+        title: "Ragana",
+        description: "All's Lost",
+        src: "/music/RaganaAllsLost.jpg",
+        alt: "Ragana 'All's Lost' Album Cover",
+        width: 128,
+        height: 128,    
+    },
+    {
+        title: "The Danse Society",
+        description: "Heaven Is Waiting",
+        src: "/music/Heaven_Is_Waiting_cover.jpg",
+        alt: "The Danse Society 'Heaven Is Waiting' Album Cover",
         width: 128,
         height: 128,    
     }
 ];
+
+// 

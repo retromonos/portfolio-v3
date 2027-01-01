@@ -48,7 +48,7 @@ export default function InspirationImage({
         <div className="absolute top-0 left-0 w-full h-full hover-project-overlay">
           <div className="absolute top-0 left-0 w-full h-full bg-plus plus-green opacity-50" />
           <div className={`${disabled ? "items-start flex-col" : "items-end"} absolute bottom-0 left-0 w-full h-full flex p-2`}>
-            <p className="text-white font-shapiro-wide font-bold">{inspiration.title}</p>
+            <p className="text-white font-shapiro-wide font-bold text-left">{inspiration.title}</p>
             {disabled && (
                 <p className="text-white font-shapiro text-sm w-full text-left">{inspiration.description}</p>
             )}

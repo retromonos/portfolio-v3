@@ -154,12 +154,16 @@ export default function Home() {
                 <InspirationImage inspiration={inspirationContent[2]} imgClass="w-89 h-fit" />
                 <InspirationImage inspiration={inspirationContent[1]} imgClass="w-89 h-fit" />
               </div>
-              <div className="hidden sm:block grow bg-plus plus-bg-light plus-deep plus-green opacity-75"/>
+              <div className="hidden sm:block grow bg-plus plus-bg-light plus-deep plus-green opacity-50"/>
             </div>
           </section>
           <section id="music" className="flex flex-col gap-2 px-4 lg:px-0">
             <div className="flex flex-row gap-2 h-32 overflow-x-scroll">
-              <div className="hidden sm:block grow bg-plus plus-bg-light plus-deep plus-purple opacity-75"/>
+              <div className="hidden sm:block grow bg-plus plus-bg-light plus-deep plus-purple opacity-50"/>
+              <InspirationImage inspiration={musicContent[2]} disabled imgClass="w-32 h-32" />
+              <InspirationImage inspiration={musicContent[3]} disabled imgClass="w-32 h-32" />
+              <InspirationImage inspiration={musicContent[4]} disabled imgClass="w-32 h-32" />
+              <InspirationImage inspiration={musicContent[1]} disabled imgClass="w-32 h-32" />
               <InspirationImage inspiration={musicContent[0]} disabled imgClass="w-32 h-32" />
             </div>
             <h2 className="font-shapiro-wide font-bold bg-neutral-600 text-white rounded-b-xl p-1 px-4">FAVORITE MUSIC</h2>
