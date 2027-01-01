@@ -90,7 +90,7 @@ export default function Home() {
       <PageReveal>
         <main
           className="relative pb-16 min-h-[calc(100vh-500px)] flex text-neutral-800 w-full max-w-4xl
-          flex-col bg-transparent gap-20"
+          flex-col bg-transparent gap-16"
         >
           <section id="home" className="w-full h-fit flex flex-col gap-8 pt-16 px-4 lg:px-0">
             <div className="flex flex-col sm:flex-row gap-10 font-shapiro">
