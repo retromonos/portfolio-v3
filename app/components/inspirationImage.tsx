@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { ArrowLeft, Link, X } from "lucide-react";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import HeroRow from "./heroRow";
 
 export default function InspirationImage({
@@ -22,6 +22,7 @@ export default function InspirationImage({
   imgClass?: string;
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const [openingAnimationKey, setOpeningAnimationKey] = useState(0);
 
   return (
     <>
@@ -29,7 +30,11 @@ export default function InspirationImage({
         type="button"
         aria-label={`See more: ${inspiration.alt}`}
         aria-haspopup="dialog"
-        onClick={() => dialogRef.current?.showModal()}
+        onClick={() => {
+          // Remount the overlay so reopening a native dialog starts a fresh animation.
+          setOpeningAnimationKey((key) => key + 1);
+          dialogRef.current?.showModal();
+        }}
         disabled={disabled}
         className={`overflow-hidden relative hover-outer w-fit h-fit block focus-visible:outline-2 focus-visible:outline-offset-4 ${disabled ? "cursor-help shrink-0" : "cursor-pointer"}`}
       >
@@ -61,7 +66,7 @@ export default function InspirationImage({
         className="fixed inset-0 m-auto max-w-4xl max-h-[95dvh] overflow-visible border-0 bg-transparent px-4 lg:px-0 text-white backdrop:bg-black/80"
       >
         <section className="relative isolate flex flex-col">
-            <div aria-hidden="true" className="inspiration-opening-overlay text-white bg-neutral-900 flex py-32 font-interference">
+            <div key={openingAnimationKey} aria-hidden="true" className="inspiration-opening-overlay text-white bg-neutral-900 flex py-32 font-interference">
                 <div className="absolute inset-0 bg-plus plus-green plus-wide project-opening-opacity"></div>
                 {/* <div className="absolute inset-0 hero-overlay2 project-opening-opacity"></div> */}
                 <div className="absolute bg-lime-700 top-0 left-0 w-full h-4 text-base">
