@@ -584,7 +584,8 @@
     a {
         color: var(--color-lime-300);
         font-family: var(--font-shapiro-wide);
-        font-size: 0.875rem;
+        font-size: 1rem;
+        /* font-size: 0.875rem; */
 
         &:hover {
             text-decoration: underline;
