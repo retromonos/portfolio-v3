@@ -6,6 +6,7 @@ import JobBullets from "../components/jobBullets";
 import Link from "next/link";
 import LatticeFrame from "../components/latticeFrame";
 import PageReveal from "../components/pageReveal";
+import { slugify } from "@/lib/utils";
 
 export default function ExperiencePage() {
     return (
@@ -44,7 +45,7 @@ export default function ExperiencePage() {
             <PageReveal>
                 <main id="jobs" className="w-full max-w-4xl mx-auto flex flex-col gap-16 mt-8 mb-12 px-4 lg:px-0">
                     {jobs.map((job, index) => (
-                        <article key={index} className="flex flex-col text-black gap-4">
+                        <article key={index} id={slugify(job.name)} className="flex flex-col text-black gap-4">
                             <div className="flex sm:hidden flex-row gap-1 mr-auto">
                                 <Link target="_blank" href={job.links[0]} aria-label={`Visit ${job.name} website`} className="bg-white text-black p-1 flex hover:scale-110 transition-transform">
                                     <Globe className="my-auto"/>

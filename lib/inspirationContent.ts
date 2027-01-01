@@ -40,7 +40,7 @@ export const inspirationContent = [
         height: 240,
     },
     {
-        title: "Thashin Bhuiyan",
+        title: "Thashin Bhuiyan (portfolio)",
         description: "<p>Work in progress! The content will be written soon.</p>",
         src: "/inspirations/ThashinHeader.png",
         alt: "Thashin Bhuiyan's Portfolio Header",
@@ -49,7 +49,24 @@ export const inspirationContent = [
     },
     {
         title: "Figma Branding",
-        description: "<p>Work in progress! The content will be written soon.</p>",
+        description: "<p>Figma's branding style was also a major influence when I was determining how I would incorporate <i>color</i> and <i>shape</i> into my site design.\
+        Theirs is very bold and vibrant but still has a similar aesthetic to mine, which was a wonderful place to take inspiration from versus the relative coldness of my original design basis, <i>Marathon</i>.</p>\
+        <p>Although my design is still mostly rectangular, I used much of their graphic design examples to base how I might add more fluidity to the site's structure, which manifests in many of the half-rounded cards and content elements displayed in the site.\
+        I felt that this made the site feel a bit more dynamic and approachable, rather than the purely harsh geometry of my prior iterations.\
+        A lot of their work I've seen—particularly work done via my school's campus leader program, <i>Figma@UCF</i>—also made wonderful use of patterns and color contrast, which I adapted to add a lot more depth into my interface's content hierarchy.\
+        </p>\
+        <figure class=\"bg-plus\">\
+        <img class=\"max-h-100\" src=\"/inspirations/FigmaEduFlyer.jpg\" alt=\"Figma@UCF Event Flyer\" />\
+        <figcaption class=\"hero-overlay-fill\">One of the event flyers from Figma@UCF that I absolutely <i>loved.</i></figcaption>\
+        </figure>\
+        <p>As an side-note, I really would like to share my appreciation to all of the campus leaders involved in <i>Figma@UCF</i>, who apart from introducing me to these design examples were instrumental in building up my design skills, through building up best-practices as well as improving my <i>technical</i> design skills via Figma usage workshops.\
+        Their talent was a big component in giving me the skills and motivation to expand my design capabilities, and I am very grateful for all of them.</p>\
+        <p>If you're reading this and you're at UCF, <a target=\"_blank\" href=\"https://www.instagram.com/figmaatucf/\">check them out!</a></p>\
+        <figure class=\"bg-plus\">\
+        <img class=\"max-h-72\" src=\"/inspirations/FigmaStar.jpeg\" alt=\"Figma star keychain\" />\
+        <figcaption class=\"hero-overlay-fill\">This Figma keychain I got from one of their events matches my site design eerily well.</figcaption>\
+        </figure>\
+        ",
         src: "/inspirations/FigmaBrandBook.png",
         alt: "Figma Brand Book Cover",
         width: 440,
