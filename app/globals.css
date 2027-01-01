@@ -466,7 +466,15 @@
 .project-opening-overlay {
     position: fixed;
     inset: 0;
-    z-index: 9999;
+    z-index: 999;
+    pointer-events: none;
+    animation: project-opening-fade 0.2s ease-out 0.5s forwards;
+}
+
+.inspiration-opening-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
     pointer-events: none;
     animation: project-opening-fade 0.2s ease-out 0.5s forwards;
 }
@@ -532,6 +540,12 @@
 
     --size: 60px;
     --plus: 24px;
+
+    &.plus-wide {
+        --size: 200px;
+        background-position: -51px -32px;
+    }
+
     background-color: var(--bg);
     background-image:
         linear-gradient(var(--bg) calc(50% - var(--plus) / 2), transparent 0 calc(50% + var(--plus) / 2), var(--bg) 0),
@@ -612,7 +626,7 @@
         animation-play-state: paused;
     }
 
-    .project-opening-overlay {
+    .project-opening-overlay, .inspiration-opening-overlay {
         display: none;
     }
   }

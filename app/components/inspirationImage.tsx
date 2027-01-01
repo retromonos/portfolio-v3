@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { ArrowLeft, Link, X } from "lucide-react";
 import { useRef } from "react";
+import HeroRow from "./heroRow";
 
 export default function InspirationImage({
   inspiration,
@@ -30,7 +31,7 @@ export default function InspirationImage({
         aria-haspopup="dialog"
         onClick={() => dialogRef.current?.showModal()}
         disabled={disabled}
-        className={`overflow-hidden relative hover-outer w-fit h-fit block focus-visible:outline-2 focus-visible:outline-offset-4 ${disabled ? "cursor-help" : "cursor-pointer"}`}
+        className={`overflow-hidden relative hover-outer w-fit h-fit block focus-visible:outline-2 focus-visible:outline-offset-4 ${disabled ? "cursor-help shrink-0" : "cursor-pointer"}`}
       >
         <Image
           src={inspiration.src}
@@ -59,9 +60,42 @@ export default function InspirationImage({
         }}
         className="fixed inset-0 m-auto max-w-4xl max-h-[95dvh] overflow-visible border-0 bg-transparent px-4 lg:px-0 text-white backdrop:bg-black/80"
       >
-        <section className="relative flex flex-col">
-
-            <button type="button" onClick={() => dialogRef.current?.close()} className="cursor-pointer absolute z-10 top-4 left-0 lg:-left-2 lg:hover:-translate-x-2 transition-all flex flex-row gap-1 font-mono">
+        <section className="relative isolate flex flex-col">
+            <div aria-hidden="true" className="inspiration-opening-overlay text-white bg-neutral-900 flex py-32 font-interference">
+                <div className="absolute inset-0 bg-plus plus-green plus-wide project-opening-opacity"></div>
+                {/* <div className="absolute inset-0 hero-overlay2 project-opening-opacity"></div> */}
+                <div className="absolute bg-lime-700 top-0 left-0 w-full h-4 text-base">
+                    {/* ▣▦ <span className='hidden sm:inline'>CONNECTING..</span> */}
+                </div>
+                <div className="absolute bg-lime-700 bottom-0 left-0 w-full h-4 text-base">
+                    {/* ▣▦ <span className='hidden sm:inline'></span> */}
+                </div>
+                <div className="relative flex flex-col items-center m-auto gap-8">
+                  <div className="flex flex-row project-opening-opacity">
+                    <HeroRow data={[0,1]} />
+                    <HeroRow data={[1,0]} />
+                    <HeroRow data={[0,1]} />
+                    <HeroRow data={[1,0]} />
+                    <HeroRow data={[0,1]} />
+                    <HeroRow data={[1,0]} />
+                    <HeroRow data={[0,1]} />
+                  </div>
+                  <div className="font-mono text-lime-300/75 h-fit -mt-1.5 text-xl">{inspiration.title}</div>
+                  <div className="flex flex-row project-opening-opacity">
+                    <HeroRow data={[1,0]} />
+                    <HeroRow data={[0,1]} />
+                    <HeroRow data={[1,0]} />
+                    <HeroRow data={[0,1]} />
+                    <HeroRow data={[1,0]} />
+                    <HeroRow data={[0,1]} />
+                    <HeroRow data={[1,0]} />
+                  </div>
+                </div>
+                {/* <div className="m-auto min-w-fit py-2 px-8 bg-lime-700 flex project-opening-link project-opening-opacity">
+                    <div className="text-2xl sm:text-5xl text-white pt-1 sm:py-1 sm:pt-3 px-0 sm:px-4 m-auto">LINK_RDY</div>
+                </div> */}
+            </div>
+            <button type="button" onClick={() => dialogRef.current?.close()} className="cursor-pointer absolute z-50 top-4 left-0 lg:-left-2 lg:hover:-translate-x-2 transition-all flex flex-row gap-1 font-mono">
                 <ArrowLeft className="text-black bg-white p-1 size-8" />
                 <div className="bg-white text-black px-3 pr-4 py-1 rounded-r-xl">
                     BACK

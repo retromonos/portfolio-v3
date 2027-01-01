@@ -40,8 +40,24 @@ export const inspirationContent = [
         height: 240,
     },
     {
-        title: "Thashin Bhuiyan (portfolio)",
-        description: "<p>Work in progress! The content will be written soon.</p>",
+        title: "Thashin Bhuiyan",
+        description: "<p>\
+        Thashin is one of my friends and a <i>now-alumni</i> of UCF, and given her similar background of being a developer/designer hybrid it was really easy for me to be influenced by her work.\
+        Most notably, her <a target=\"_blank\" href=\"https://thashin.design\">portfolio site</a>, which is rife with wonderful micro-interactions and details that really make her portfolio feel alive.</p>\
+        <p>I was blown away when I first saw her current portfolio, not just from how clean the design was but also with just how many things were interactable.\
+        Everything has some sort of animation or feedback which engages me in the site, without being overwhelming or distracting. I found myself looking through every page, reading about her work and her career while I tried to see what every little thing did, which I think is <i>exactly</i> what a personal portfolio should set out to do.</p>\
+        <figure class=\"bg-plus\">\
+        <img class=\"max-h-80\" src=\"/inspirations/ThashinShips.png\" alt=\"Portfolio components evolution\" />\
+        <figcaption class=\"hero-overlay-fill\">Clicking on the ocean spawns in boats and ships that start to battle one-another.</figcaption>\
+        </figure>\
+        <p>What I took away from her site is the impact of depth, not just in the visual hierarchy but also in the <i>interactions</i>.\
+        Everything did something, and because everything did something I <i>looked at everything</i>, because I expected that there would be feedback or some sort of reward for doing so.\
+        Each part of my design should have a purpose, a reason to exist besides just being fluff. That's not to say that I can't have fun with my design—her boat minigame proves that.\
+        But everything should feel <i>worth</i> the effort it takes to interact with it.</p>\
+        <p>That can mean adding a fun animation or \'treat\' to the user, but it can also be more valuable information, like these mini-articles.\
+        The thumbnail images on the home page add variety to the page visuals, but they <i>also</i> serve as insight to my own thought processes once you interact with them, rather than just being window dressing.\
+        If I can set the expectation early that the whole site is worth exploring, then all of my other content, even the \"simple\" elements, gain much more purpose.</p>\
+        <p>If you haven't already, please <a target=\"_blank\" href=\"https://thashin.design\">check out her site!</a> I promise it will be worth it.</p>",
         src: "/inspirations/ThashinHeader.png",
         alt: "Thashin Bhuiyan's Portfolio Header",
         width: 440,
